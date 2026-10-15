@@ -1,5 +1,5 @@
 {
- "data_xlsx": "../qabage-skill-v1-deepseek/analysis/Data.xlsx",
+ "data_xlsx": "analysis/inputs/Data.xlsx",
  "runs": [
   {
    "file": "DeepSeek-llm_eval_run_1/qabage-DeepSeek-llm_eval_run_1.json",

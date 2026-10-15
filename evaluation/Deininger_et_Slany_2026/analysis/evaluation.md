@@ -625,7 +625,7 @@ The undecided items not routed to the LLM are accounted for exactly. Diagnostic 
 | GPT 6.1 Sol High | 2 | 2677 | 184 | 1 | 8 | 147 | 156 |
 | GPT 6.1 Sol High | 3 | 2677 | 184 | 2 | 7 | 145 | 154 |
 
-The routing policy is explicit in [decide.py](../../qabage-gherkin-jev/scripts/decide.py) (finalize and prune_dependent), and [aggregate.py](../../qabage-gherkin-jev/scripts/aggregate.py) excludes moot providers from state-establishment findings. This is expected behavior, but a blanket statement that the LLM resolves every undecided question would be inaccurate.
+The routing policy is explicit in [decide.py](../../../qabage-gherkin-jev/scripts/decide.py) (finalize and prune_dependent), and [aggregate.py](../../../qabage-gherkin-jev/scripts/aggregate.py) excludes moot providers from state-establishment findings. This is expected behavior, but a blanket statement that the LLM resolves every undecided question would be inaccurate.
 
 ### Failed Jev call
 
@@ -685,7 +685,7 @@ Three repeats describe observed stability; they cannot establish strict determin
 ### Reproduce this single report
 
 ```sh
-python3 Deininger/analysis/evaluate_all_runs.py
+python3 evaluation/Deininger_et_Slany_2026/analysis/evaluate_all_runs.py
 ```
 
 Python 3.10+ and the standard library suffice. Paths resolve relative to the script, so an absolute script path works from any directory. `--root` accepts another Deininger directory; `--output` changes the Markdown destination; `--human-mode rank` omits the exploratory converted-scale table. The script reads JSON verdicts and CSV reviewer ratings, scans `.md` and `.txt` chats, validates joins and counts, computes all tables, and writes only one Markdown file. The optional other-corpus audit reads sibling QABAGE-v2 DeepSeek exports and reviewer mapping/Data.xlsx when present. It does not modify inputs or regenerate legacy artifacts. All arithmetic uses unrounded counts; tables round only at presentation. Bootstrap seed is 20261014. No clock timestamp or machine-specific path is embedded, so identical available inputs, options and Python behavior yield identical output bytes.
@@ -695,15 +695,16 @@ Python 3.10+ and the standard library suffice. Paths resolve relative to the scr
 
 | Relative path | SHA-256 |
 | --- | --- |
-| ../qabage-skill-v1-deepseek/analysis/Data.xlsx | ab97a97ab04131c0f4e14587a100ae97d42a92d6fd1a23f011660ec023d8f41a |
-| ../qabage-skill-v2/DeepSeek-llm_eval_run_1/qabage-DeepSeek-llm_eval_run_1.json | 8387f1968a837c2194ddb423df2f4ee94e2adb605db9656c7e84fcd485e3582e |
-| ../qabage-skill-v2/DeepSeek-llm_eval_run_2/qabage-DeepSeek-llm_eval_run_2.json | 711522e4c6a14696b66b53f8c35c158c4203dfaf547a059c1ff5a53f31a2daeb |
-| ../qabage-skill-v2/DeepSeek-llm_eval_run_3/qabage-DeepSeek-llm_eval_run_3.json | 0992b7df542c69a4c81233268aed70901075328ad38d25b8ae0c9c78ee1b646c |
-| ../qabage-skill-v2/analysis/metrics.json | 47c5a8cc6ccb608e3ff4a4118be354e4841321b463ad3296c80f9a47fd5a3114 |
-| ../qabage-skill-v2/deepseek-4.1-flash-jev_eval_run_1/qabage_run_1.json | 582c1a865a91dccc88d239baa0aeea4dddabb136d3e318726cd7bb5a30b3ead7 |
-| ../qabage-skill-v2/deepseek-4.1-flash-jev_eval_run_2/qabage_run_2.json | b976a4d214457c5165de6cb4c50fcefdf7d0eac59508865ff527995be8359e93 |
-| ../qabage-skill-v2/deepseek-4.1-flash-jev_eval_run_3/qabage_run_3.json | 6a5aa2d17078dad8a8774851634eebb7afd2ad4b75e2b3c7ad400066a660d0ef |
-| analysis/evaluate_all_runs.py | 8f94718dc0c6b872d340f900647882393d6fdd8a89add3154659ce28f99c57b4 |
+| ../Deininger_et_Slany_2026-features_sample_50.zip | b9ead2cf517e89f5d42e968e11a448a7fa6afdb59b9d6a8bf30a15451c7c4c95 |
+| ../Wautelet_et_al._2023/DeepSeek-llm_eval_run_1/qabage-DeepSeek-llm_eval_run_1.json | 8387f1968a837c2194ddb423df2f4ee94e2adb605db9656c7e84fcd485e3582e |
+| ../Wautelet_et_al._2023/DeepSeek-llm_eval_run_2/qabage-DeepSeek-llm_eval_run_2.json | 711522e4c6a14696b66b53f8c35c158c4203dfaf547a059c1ff5a53f31a2daeb |
+| ../Wautelet_et_al._2023/DeepSeek-llm_eval_run_3/qabage-DeepSeek-llm_eval_run_3.json | 0992b7df542c69a4c81233268aed70901075328ad38d25b8ae0c9c78ee1b646c |
+| ../Wautelet_et_al._2023/analysis/inputs/Data.xlsx | ab97a97ab04131c0f4e14587a100ae97d42a92d6fd1a23f011660ec023d8f41a |
+| ../Wautelet_et_al._2023/analysis/metrics.json | 47c5a8cc6ccb608e3ff4a4118be354e4841321b463ad3296c80f9a47fd5a3114 |
+| ../Wautelet_et_al._2023/deepseek-4.1-flash-jev_eval_run_1/qabage_run_1.json | 582c1a865a91dccc88d239baa0aeea4dddabb136d3e318726cd7bb5a30b3ead7 |
+| ../Wautelet_et_al._2023/deepseek-4.1-flash-jev_eval_run_2/qabage_run_2.json | b976a4d214457c5165de6cb4c50fcefdf7d0eac59508865ff527995be8359e93 |
+| ../Wautelet_et_al._2023/deepseek-4.1-flash-jev_eval_run_3/qabage_run_3.json | 6a5aa2d17078dad8a8774851634eebb7afd2ad4b75e2b3c7ad400066a660d0ef |
+| analysis/evaluate_all_runs.py | fd5940addf06fa14cfb28e93ebffe7ae6c2eb05a84cd513077146f8ceca11e2f |
 | analysis/inputs/calibration_key.csv | 11db62d57ada7e9012a1a99a5a796cda337ce4537610dff75e676282f2f7613b |
 | analysis/inputs/calibration_packet.md | 7d7b2cac174bf3f3c075422ea8b7bec80feaeb87431ff1231277809c5afaf8f9 |
 | analysis/inputs/gold_selection.csv | b783f7b683473ba7cd92b636fd440502afdc22802ce75adc0b061294fd6f6ef0 |
@@ -755,6 +756,5 @@ Python 3.10+ and the standard library suffice. Paths resolve relative to the scr
 | deininger-Sol_6.1_High-LLM_only-run_2/qabage.json | 4b454e1a0915980471efd50d342655d3bf3376a12553e97c8711bd1fdcc838ff |
 | deininger-Sol_6.1_High-LLM_only-run_3/codex-session-01a13554-e668-70e2-85c4-0e413352874d.md | 996e06c2d7590a4ba418c75698ab4a34656cf892a94933edc00bbdc0403e083b |
 | deininger-Sol_6.1_High-LLM_only-run_3/qabage.json | e64132ca9eb3c025dc25b9b1617bad5b6f0d677c9566d360dae78fc230be8c13 |
-| features_sample_50.zip | b9ead2cf517e89f5d42e968e11a448a7fa6afdb59b9d6a8bf30a15451c7c4c95 |
 
 </details>

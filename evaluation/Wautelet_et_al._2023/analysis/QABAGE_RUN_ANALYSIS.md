@@ -487,7 +487,7 @@ after Cook & Campbell (1979).
   LLM-only passing labels, diagnostic roles and provider checks need not have reasons, so this
   does not establish an explanation for every decision. Historical passing Ubiquity verdicts
   also contain a hardcoded Jev evaluator label; the local aggregators have been corrected for
-  future exports. See the [provenance audit](../../Deininger/analysis/evaluation.md#41-audit-of-provenance-retained-records-and-handoff).
+  future exports. See the [provenance audit](../../Deininger_et_Slany_2026/analysis/evaluation.md#41-audit-of-provenance-retained-records-and-handoff).
   Integrity agrees with the reviewers in all eighteen runs.
 - **Reproducibility.** The hybrid is more stable with every answering model: 5–11 changing verdicts
   within a three-run setup against 16–36 for LLM-only. Over all nine runs per skill, 379/400
@@ -527,7 +527,7 @@ after Cook & Campbell (1979).
 
 ## Appendix A. Input files
 
-Every path is relative to `qabage-skill-v2`; the manifest is the authoritative input inventory.
+Every run path is relative to `evaluation/Wautelet_et_al._2023`; the manifest is the authoritative input inventory.
 QWen chat exports carry separate hashes and contain the usage records in T16.
 
 | Run | Result file | SHA-256 | Chat export SHA-256 |
@@ -550,13 +550,12 @@ QWen chat exports carry separate hashes and contain the usage records in T16.
 | QWen+Jev r1 | `QWen_3.8_Next_High-Jev-eval_run_1/qabage.json` | `4187cb8bb75a9b78aee504871518cf27b56a9d04827e3e1a75a51bc594827e4c` | `f9b6ce7eaad0b8a4a12434241f37acae090f653b7ca0682b2600a30efa9c800f` |
 | QWen+Jev r2 | `QWen_3.8_Next_High-Jev-eval_run_2/qabage.json` | `6ae9bc06ebd4d000965c76c223f8fe27b79ed4f50632b3efd6314c76907f3fbd` | `637905b07bb41fdb51083f6d3fee4955d764561bdcbe59a724363ad7391a07c3` |
 | QWen+Jev r3 | `QWen_3.8_Next_High-Jev-eval_run_3/qabage.json` | `6aa7eca2d2841c667f2f81c7ab1b58508e793ba05ad4ac62c690e5b8a667e05a` | `bfc36b8fd83034f1ca13cc0a77c2b2cf385b382f066bec1a6e238eceed65ceeb` |
-| Reviewer labels | `../qabage-skill-v1-deepseek/analysis/Data.xlsx` | `ab97a97ab04131c0f4e14587a100ae97d42a92d6fd1a23f011660ec023d8f41a` | — |
+| Reviewer labels | `analysis/inputs/Data.xlsx` | `ab97a97ab04131c0f4e14587a100ae97d42a92d6fd1a23f011660ec023d8f41a` | — |
 
 ## Appendix B. Regenerating every table
 
 ```bash
-cd qabage-skill-v2
-python3 analysis/qabage_compare_runs.py analysis/manifest.json --data-dir . --out-dir analysis
+python3 evaluation/Wautelet_et_al._2023/analysis/qabage_compare_runs.py evaluation/Wautelet_et_al._2023/analysis/manifest.json --data-dir evaluation/Wautelet_et_al._2023 --out-dir /tmp/qabage-wautelet-reproduced
 ```
 
 The script checks every input against its SHA-256, parses the six QWen `/usage` costs, and writes

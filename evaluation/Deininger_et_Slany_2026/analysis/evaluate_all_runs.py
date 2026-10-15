@@ -253,7 +253,12 @@ def main():
     read(inputs/'human_rubric.md')
     packet = read(inputs/'calibration_packet.md').decode().replace('\r\n', '\n')
     sections = {m[1]: m[2] for m in re.finditer(r'^## (R\d{3})\s+\([^\n]+\)\n(.*?)(?=^## R\d{3}|\Z)', packet, re.M|re.S)}
-    archive = zipfile.ZipFile(io.BytesIO(read(root/'features_sample_50.zip')))
+    archive_path = root.parent/'Deininger_et_Slany_2026-features_sample_50.zip'
+    # Also accept the original, pre-packaging directory layout via --root.
+    if not archive_path.is_file():
+        archive_path = root/'features_sample_50.zip'
+    archive_bytes = read_external(archive_path) if archive_path.parent == root.parent else read(archive_path)
+    archive = zipfile.ZipFile(io.BytesIO(archive_bytes))
     manifest = csv_rows(archive.read('features_sample_50/sample_manifest.csv').decode(), 'rating_id')
     ids = sorted(manifest)
     assert len(ids) == 9 and sum(int(r['scenario_count']) for r in manifest.values()) == 50
@@ -504,7 +509,7 @@ def main():
             assert i['question']=='establishes' and parent['band']=='correct'
         rows.append([MODELS[m],r,len(records),sum(i['question']=='role' for i in records),len(diagnostic),len(moot),len(routed),v['jev']['undecided']])
     add('The undecided items not routed to the LLM are accounted for exactly. Diagnostic roles are retained with a low-confidence flag and do not decide the main rule-based Integrity verdict. Moot establishes questions ask whether another scenario supplies a starting state; when the parent confidently says no unstated state is needed, that provider check cannot affect Completeness and is pruned. They are neither lost nor silently resolved by the LLM. The exact skipped count ranges from 7 to 10.\n\n'+table(['Model','Run','Retained Jev records','All role records','Undecided diagnostic roles','Undecided moot providers','Sent to LLM','Total undecided'],rows))
-    add('The routing policy is explicit in [decide.py](../../qabage-gherkin-jev/scripts/decide.py) (finalize and prune_dependent), and [aggregate.py](../../qabage-gherkin-jev/scripts/aggregate.py) excludes moot providers from state-establishment findings. This is expected behavior, but a blanket statement that the LLM resolves every undecided question would be inaccurate.')
+    add('The routing policy is explicit in [decide.py](../../../qabage-gherkin-jev/scripts/decide.py) (finalize and prune_dependent), and [aggregate.py](../../../qabage-gherkin-jev/scripts/aggregate.py) excludes moot providers from state-establishment findings. This is expected behavior, but a blanket statement that the LLM resolves every undecided question would be inaccurate.')
     rows=[]
     for (m,s,r),v in runs.items():
         for item in v['records'].values():
@@ -528,7 +533,7 @@ def main():
     # Audit duplicate differences; LLM disagreement is not a reference label.
     corpus_groups={'Deininger':{'LLM':[runs[('DeepSeek_v4.1_Flash_High','LLM_only',r)]['data'] for r in [1,2,3]],
                                'Jev':[runs[('DeepSeek_v4.1_Flash_High','Jev',r)]['data'] for r in [1,2,3]]}}
-    peer=root.parent/'qabage-skill-v2'
+    peer=root.parent/'Wautelet_et_al._2023'
     if peer.is_dir():
         cg={'LLM':[],'Jev':[]}
         for folder in sorted(peer.iterdir()):
@@ -541,7 +546,7 @@ def main():
             corpus_groups['QABAGE-v2']=cg
     labels={}
     map_path=peer/'analysis'/'metrics.json'
-    label_path=root.parent/'qabage-skill-v1-deepseek'/'analysis'/'Data.xlsx'
+    label_path=peer/'analysis'/'inputs'/'Data.xlsx'
     if map_path.is_file() and label_path.is_file() and 'QABAGE-v2' in corpus_groups:
         mapping=json.loads(read_external(map_path))['reviewers']['mapping']
         cells=xlsx_cells(read_external(label_path))
@@ -563,7 +568,7 @@ def main():
     add('The other QABAGE corpus supplies reviewer Uniqueness labels for the two displayed additional pairs; the saved row mapping uses title/body similarity, not a direct pair annotation. Deininger has no reviewer Uniqueness labels, so duplicate recall against its experts cannot be calculated. The current disagreements are candidate errors, not a held-out improvement result. No duplicate thresholds or prompts were tuned to these examples. A prospective improvement should be frozen using a development set, then compared on separate, independently annotated held-out pairs, reporting duplicate precision and recall as well as LLM workload. These already-inspected examples cannot serve as an untouched holdout.')
     add('### Human rubric alignment\n\nThe often-quoted Singularity κ≈0.069 is **human A versus human B** on the nine Deininger whole-output ratings, not QABAGE-versus-human agreement. Low agreement and ceiling-heavy scores make this a weak reference, but that statistic alone does not establish the cause or prove all validation impossible. The paper rubric asks one behavior per scenario; the QABAGE implementation separately evaluates multi-purpose events, chained When/Then blocks and separable Then results. Essentiality also has its own action-count rules. Align and pilot those constructs before collecting new QABAGE labels; keep the original paper labels unchanged and restrict the present comparison to the correspondences already disclosed. New labels should identify scenario/step/pair units, support a verdict with cited text, and distinguish distinct outcomes, data-only duplicates and meaningful precondition differences. Independently blinded agreement should be assessed before adjudication. Completeness source coverage must remain separate from QABAGE internal completeness.')
     add('### Limits on interpretation\n\nThree repeats describe observed stability; they cannot establish strict determinism or guarantee future behavior. File averaging can hide scenario-level disagreement, which is why section 1 also reports verdict agreement. Shared deterministic rules and, in the Jev skill, a shared Jev model can increase agreement independently of LLM similarity. Historical Ubiquity provenance errors are audited above and are not evidence of billed Jev calls. All score calculations use final verdicts rather than provenance labels. Jev-band diagnostics now include every exported question. Human validation remains limited to two partially corresponding constructs, nine outputs and high human scores with ties. No significance tests, universal model ranking or cross-attribute reliability claim is made.')
-    add('### Reproduce this single report\n\n```sh\npython3 Deininger/'+analysis_name+'/evaluate_all_runs.py\n```\n\nPython 3.10+ and the standard library suffice. Paths resolve relative to the script, so an absolute script path works from any directory. `--root` accepts another Deininger directory; `--output` changes the Markdown destination; `--human-mode rank` omits the exploratory converted-scale table. The script reads JSON verdicts and CSV reviewer ratings, scans `.md` and `.txt` chats, validates joins and counts, computes all tables, and writes only one Markdown file. The optional other-corpus audit reads sibling QABAGE-v2 DeepSeek exports and reviewer mapping/Data.xlsx when present. It does not modify inputs or regenerate legacy artifacts. All arithmetic uses unrounded counts; tables round only at presentation. Bootstrap seed is '+str(SEED)+'. No clock timestamp or machine-specific path is embedded, so identical available inputs, options and Python behavior yield identical output bytes.')
+    add('### Reproduce this single report\n\n```sh\npython3 evaluation/'+root.name+'/'+analysis_name+'/evaluate_all_runs.py\n```\n\nPython 3.10+ and the standard library suffice. Paths resolve relative to the script, so an absolute script path works from any directory. `--root` accepts another Deininger directory; `--output` changes the Markdown destination; `--human-mode rank` omits the exploratory converted-scale table. The script reads JSON verdicts and CSV reviewer ratings, scans `.md` and `.txt` chats, validates joins and counts, computes all tables, and writes only one Markdown file. The optional other-corpus audit reads sibling QABAGE-v2 DeepSeek exports and reviewer mapping/Data.xlsx when present. It does not modify inputs or regenerate legacy artifacts. All arithmetic uses unrounded counts; tables round only at presentation. Bootstrap seed is '+str(SEED)+'. No clock timestamp or machine-specific path is embedded, so identical available inputs, options and Python behavior yield identical output bytes.')
     sources[analysis_name+'/evaluate_all_runs.py'] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     add('<details>\n<summary>Input and generator SHA-256</summary>\n\n'+table(['Relative path','SHA-256'],sorted(sources.items()))+'\n\n</details>')
     output.write_text('\n\n'.join(text)+'\n',encoding='utf-8')

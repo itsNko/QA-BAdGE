@@ -1,0 +1,15 @@
+**QA-BAdGE**
+
+- [Home](Home.md)
+- [Repository and artifacts](Repository-and-Artifacts.md)
+- [State of the art](State-of-the-Art.md)
+- [Architecture](Architecture.md)
+- [Attributes](Attributes.md)
+- [Installation and usage](Installation-and-Usage.md)
+- [Outputs and interpretation](Outputs-and-Interpretation.md)
+- [Evaluation design](Evaluation-Design.md)
+- [Wautelet evaluation](Evaluation-Wautelet.md)
+- [Deininger evaluation](Evaluation-Deininger.md)
+- [Reproduce the analyses](Reproducing-the-Analyses.md)
+- [References](References.md)
+- [Publish the Wiki](Publishing-the-Wiki.md)
