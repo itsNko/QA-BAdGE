@@ -42,10 +42,4 @@ The marker identifies review dependence. It does not report that a human reviewe
 
 Workbook construction is deterministic code over result data. Re-rendering an old JSON does not reconstruct missing historical metadata, nor does it repair an incorrect evaluator label stored in that JSON.
 
-## Historical provenance limitations
-
-The conducted evaluations retain an evaluator-label bug: passing Ubiquity verdicts could be attributed to `jev` even in LLM-only runs. The source aggregators now derive attribution from recorded suite pair evaluators, or use `rule` when no pairs exist. The `.skill` snapshots and historical JSON/Excel exports retain the earlier state. This metadata error does not alter pass/fail scores and does not establish that Jev was called in an LLM-only run. Check run metadata and term-pair evidence.
-
-LLM-only evaluation runs used the `defects` reason policy. Passing labels, diagnostic roles and `establishes` provider checks need not have prose reasons. The defensible traceability claim is that decisions retain rule evidence, Jev probability/band evidence, or LLM labels with reasons where the policy requires them. There is no historical explanation for every passing label.
-
 The [Deininger report's provenance audit](https://github.com/itsNko/QA-BAdGE/blob/main/evaluation/Deininger_et_Slany_2026/analysis/evaluation.md#41-audit-of-provenance-retained-records-and-handoff) also reconciles diagnostic records, moot providers and a failed call sample. A failed sample does not mean an unanswered question when other samples succeeded.
