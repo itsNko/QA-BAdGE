@@ -1,0 +1,4114 @@
+{
+ "between_llms": {
+  "qabage-gherkin-jev (DS vs GPT)": {
+   "first_stricter": 1,
+   "items": 16,
+   "items_by_question": {
+    "imperative": 2,
+    "jargon": 3,
+    "unstated_starting_state": 5,
+    "vague": 6
+   },
+   "items_of": 1676,
+   "second_stricter": 15,
+   "verdicts": {
+    "Clarity": 1,
+    "Completeness": 5,
+    "Essentiality": 0,
+    "Focus": 0,
+    "Integrity": 0,
+    "Singularity": 0,
+    "Ubiquity": 0,
+    "Uniqueness": 0
+   },
+   "verdicts_total": 6
+  },
+  "qabage-gherkin-jev (DS vs QWen)": {
+   "first_stricter": 4,
+   "items": 18,
+   "items_by_question": {
+    "imperative": 1,
+    "jargon": 4,
+    "multi_purpose_events": 1,
+    "purpose_unidentifiable": 2,
+    "unstated_starting_state": 3,
+    "vague": 7
+   },
+   "items_of": 1676,
+   "second_stricter": 14,
+   "verdicts": {
+    "Clarity": 3,
+    "Completeness": 2,
+    "Essentiality": 0,
+    "Focus": 0,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 0,
+    "Uniqueness": 0
+   },
+   "verdicts_total": 6
+  },
+  "qabage-gherkin-jev (GPT vs QWen)": {
+   "first_stricter": 12,
+   "items": 20,
+   "items_by_question": {
+    "imperative": 1,
+    "jargon": 5,
+    "multi_purpose_events": 1,
+    "purpose_unidentifiable": 2,
+    "unstated_starting_state": 6,
+    "vague": 5
+   },
+   "items_of": 1676,
+   "second_stricter": 8,
+   "verdicts": {
+    "Clarity": 4,
+    "Completeness": 5,
+    "Essentiality": 0,
+    "Focus": 0,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 0,
+    "Uniqueness": 0
+   },
+   "verdicts_total": 10
+  },
+  "qabage-gherkin-llm (DS vs GPT)": {
+   "first_stricter": 8,
+   "items": 38,
+   "items_by_question": {
+    "duplicate": 3,
+    "imperative": 6,
+    "new_action": 1,
+    "purpose_unidentifiable": 2,
+    "separate_result": 1,
+    "titles_same": 1,
+    "unstated_starting_state": 13,
+    "vague": 11
+   },
+   "items_of": 1676,
+   "second_stricter": 30,
+   "verdicts": {
+    "Clarity": 1,
+    "Completeness": 12,
+    "Essentiality": 1,
+    "Focus": 6,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 0,
+    "Uniqueness": 4
+   },
+   "verdicts_total": 25
+  },
+  "qabage-gherkin-llm (DS vs QWen)": {
+   "first_stricter": 7,
+   "items": 31,
+   "items_by_question": {
+    "duplicate": 2,
+    "imperative": 4,
+    "jargon": 5,
+    "multi_purpose_events": 1,
+    "separate_result": 1,
+    "ungrounded_reference": 2,
+    "unstated_starting_state": 1,
+    "vague": 15
+   },
+   "items_of": 1676,
+   "second_stricter": 24,
+   "verdicts": {
+    "Clarity": 6,
+    "Completeness": 2,
+    "Essentiality": 0,
+    "Focus": 4,
+    "Integrity": 0,
+    "Singularity": 2,
+    "Ubiquity": 0,
+    "Uniqueness": 4
+   },
+   "verdicts_total": 18
+  },
+  "qabage-gherkin-llm (GPT vs QWen)": {
+   "first_stricter": 24,
+   "items": 43,
+   "items_by_question": {
+    "duplicate": 1,
+    "imperative": 10,
+    "jargon": 5,
+    "multi_purpose_events": 1,
+    "new_action": 1,
+    "purpose_unidentifiable": 2,
+    "separate_result": 2,
+    "titles_same": 1,
+    "ungrounded_reference": 2,
+    "unstated_starting_state": 12,
+    "vague": 6
+   },
+   "items_of": 1676,
+   "second_stricter": 19,
+   "verdicts": {
+    "Clarity": 5,
+    "Completeness": 14,
+    "Essentiality": 1,
+    "Focus": 6,
+    "Integrity": 0,
+    "Singularity": 3,
+    "Ubiquity": 0,
+    "Uniqueness": 0
+   },
+   "verdicts_total": 29
+  }
+ },
+ "between_skills": {
+  "DeepSeek (LLM-only vs Jev+LLM)": {
+   "first_stricter": 3,
+   "items": 61,
+   "items_by_question": {
+    "duplicate": 2,
+    "given_action": 1,
+    "imperative": 14,
+    "jargon": 1,
+    "multi_purpose_events": 1,
+    "purpose_unidentifiable": 5,
+    "same_concept": 1,
+    "separate_result": 6,
+    "titles_same": 1,
+    "ungrounded_reference": 9,
+    "unstated_starting_state": 6,
+    "vague": 14
+   },
+   "items_of": 1676,
+   "second_stricter": 58,
+   "verdicts": {
+    "Clarity": 7,
+    "Completeness": 13,
+    "Essentiality": 1,
+    "Focus": 8,
+    "Integrity": 0,
+    "Singularity": 0,
+    "Ubiquity": 1,
+    "Uniqueness": 4
+   },
+   "verdicts_total": 34
+  },
+  "GPT (LLM-only vs Jev+LLM)": {
+   "first_stricter": 6,
+   "items": 59,
+   "items_by_question": {
+    "duplicate": 1,
+    "given_action": 1,
+    "imperative": 12,
+    "jargon": 2,
+    "multi_purpose_events": 1,
+    "new_action": 1,
+    "purpose_unidentifiable": 3,
+    "same_concept": 1,
+    "separate_result": 7,
+    "ungrounded_reference": 9,
+    "unstated_starting_state": 10,
+    "vague": 11
+   },
+   "items_of": 1676,
+   "second_stricter": 53,
+   "verdicts": {
+    "Clarity": 7,
+    "Completeness": 16,
+    "Essentiality": 2,
+    "Focus": 4,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 1,
+    "Uniqueness": 0
+   },
+   "verdicts_total": 31
+  },
+  "QWen (LLM-only vs Jev+LLM)": {
+   "first_stricter": 7,
+   "items": 62,
+   "items_by_question": {
+    "given_action": 1,
+    "imperative": 15,
+    "jargon": 8,
+    "multi_purpose_events": 1,
+    "purpose_unidentifiable": 7,
+    "same_concept": 1,
+    "separate_result": 7,
+    "titles_same": 1,
+    "ungrounded_reference": 7,
+    "unstated_starting_state": 6,
+    "vague": 8
+   },
+   "items_of": 1676,
+   "second_stricter": 55,
+   "verdicts": {
+    "Clarity": 8,
+    "Completeness": 11,
+    "Essentiality": 1,
+    "Focus": 8,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 1,
+    "Uniqueness": 0
+   },
+   "verdicts_total": 30
+  }
+ },
+ "contradictions": {
+  "DS-LLM": {
+   "defect_where_jev_correct": 4.0,
+   "no_defect_where_jev_violated": 55.666666666666664
+  },
+  "GPT-LLM": {
+   "defect_where_jev_correct": 4.666666666666667,
+   "no_defect_where_jev_violated": 46.666666666666664
+  },
+  "QWen-LLM": {
+   "defect_where_jev_correct": 7.666666666666667,
+   "no_defect_where_jev_violated": 44.333333333333336
+  }
+ },
+ "defect_rate_by_question": {
+  "duplicate": {
+   "DS+Jev": 0.04225352112676056,
+   "DS-LLM": 0.07042253521126761,
+   "GPT+Jev": 0.04225352112676056,
+   "GPT-LLM": 0.028169014084507043,
+   "QWen+Jev": 0.04225352112676056,
+   "QWen-LLM": 0.04225352112676056,
+   "n": 71
+  },
+  "establishes": {
+   "DS+Jev": 0.9473684210526315,
+   "DS-LLM": 0.9473684210526315,
+   "GPT+Jev": 0.9473684210526315,
+   "GPT-LLM": 0.9473684210526315,
+   "QWen+Jev": 0.9473684210526315,
+   "QWen-LLM": 0.9473684210526315,
+   "n": 38
+  },
+  "extraneous": {
+   "DS+Jev": 0.0,
+   "DS-LLM": 0.0,
+   "GPT+Jev": 0.0,
+   "GPT-LLM": 0.0,
+   "QWen+Jev": 0.0,
+   "QWen-LLM": 0.0016420361247947454,
+   "n": 203
+  },
+  "given_action": {
+   "DS+Jev": 0.20000000000000004,
+   "DS-LLM": 0.15,
+   "GPT+Jev": 0.20000000000000004,
+   "GPT-LLM": 0.15,
+   "QWen+Jev": 0.20000000000000004,
+   "QWen-LLM": 0.15,
+   "n": 20
+  },
+  "imperative": {
+   "DS+Jev": 0.2011173184357542,
+   "DS-LLM": 0.11545623836126628,
+   "GPT+Jev": 0.20670391061452512,
+   "GPT-LLM": 0.15083798882681565,
+   "QWen+Jev": 0.20670391061452512,
+   "QWen-LLM": 0.1266294227188082,
+   "n": 179
+  },
+  "jargon": {
+   "DS+Jev": 0.016216216216216217,
+   "DS-LLM": 0.009009009009009009,
+   "GPT+Jev": 0.014414414414414415,
+   "GPT-LLM": 0.007207207207207207,
+   "QWen+Jev": 0.019819819819819822,
+   "QWen-LLM": 0.032432432432432434,
+   "n": 185
+  },
+  "multi_purpose_events": {
+   "DS+Jev": 0.05673758865248227,
+   "DS-LLM": 0.0425531914893617,
+   "GPT+Jev": 0.06382978723404255,
+   "GPT-LLM": 0.0425531914893617,
+   "QWen+Jev": 0.04964539007092198,
+   "QWen-LLM": 0.02127659574468085,
+   "n": 47
+  },
+  "new_action": {
+   "DS+Jev": 0.9,
+   "DS-LLM": 0.8916666666666666,
+   "GPT+Jev": 0.9,
+   "GPT-LLM": 0.875,
+   "QWen+Jev": 0.9,
+   "QWen-LLM": 0.8916666666666666,
+   "n": 40
+  },
+  "purpose_unidentifiable": {
+   "DS+Jev": 0.10000000000000002,
+   "DS-LLM": 0.013333333333333334,
+   "GPT+Jev": 0.10000000000000002,
+   "GPT-LLM": 0.04,
+   "QWen+Jev": 0.13333333333333333,
+   "QWen-LLM": 0.02666666666666667,
+   "n": 50
+  },
+  "same_concept": {
+   "DS+Jev": 0.004366812227074236,
+   "DS-LLM": 0.0029112081513828236,
+   "GPT+Jev": 0.00363901018922853,
+   "GPT-LLM": 0.002183406113537118,
+   "QWen+Jev": 0.00363901018922853,
+   "QWen-LLM": 0.005094614264919942,
+   "n": 458
+  },
+  "separate_result": {
+   "DS+Jev": 0.27941176470588236,
+   "DS-LLM": 0.18627450980392157,
+   "GPT+Jev": 0.2696078431372549,
+   "GPT-LLM": 0.18137254901960786,
+   "QWen+Jev": 0.2843137254901961,
+   "QWen-LLM": 0.18137254901960786,
+   "n": 68
+  },
+  "titles_same": {
+   "DS+Jev": 0.037037037037037035,
+   "DS-LLM": 0.08641975308641975,
+   "GPT+Jev": 0.037037037037037035,
+   "GPT-LLM": 0.037037037037037035,
+   "QWen+Jev": 0.037037037037037035,
+   "QWen-LLM": 0.06172839506172839,
+   "n": 27
+  },
+  "ungrounded_reference": {
+   "DS+Jev": 0.2857142857142857,
+   "DS-LLM": 0.019047619047619046,
+   "GPT+Jev": 0.2857142857142857,
+   "GPT-LLM": 0.02857142857142857,
+   "QWen+Jev": 0.2857142857142857,
+   "QWen-LLM": 0.07619047619047618,
+   "n": 35
+  },
+  "unstated_starting_state": {
+   "DS+Jev": 0.16666666666666666,
+   "DS-LLM": 0.06862745098039216,
+   "GPT+Jev": 0.23039215686274508,
+   "GPT-LLM": 0.16666666666666666,
+   "QWen+Jev": 0.1519607843137255,
+   "QWen-LLM": 0.0784313725490196,
+   "n": 68
+  },
+  "vague": {
+   "DS+Jev": 0.11408199643493762,
+   "DS-LLM": 0.04278074866310161,
+   "GPT+Jev": 0.1443850267379679,
+   "GPT-LLM": 0.0909090909090909,
+   "QWen+Jev": 0.1461675579322638,
+   "QWen-LLM": 0.12477718360071301,
+   "n": 187
+  }
+ },
+ "defect_share_by_zone": {
+  "DS+Jev": {
+   "correct": 0.0,
+   "undecided": 0.09401709401709402,
+   "violated": 0.9981060606060606
+  },
+  "DS-LLM": {
+   "correct": 0.002976190476190476,
+   "undecided": 0.0641025641025641,
+   "violated": 0.6837121212121211
+  },
+  "GPT+Jev": {
+   "correct": 0.000248015873015873,
+   "undecided": 0.1581196581196581,
+   "violated": 0.9962121212121211
+  },
+  "GPT-LLM": {
+   "correct": 0.003472222222222222,
+   "undecided": 0.11538461538461538,
+   "violated": 0.7348484848484849
+  },
+  "QWen+Jev": {
+   "correct": 0.0,
+   "undecided": 0.1452991452991453,
+   "violated": 0.9981060606060606
+  },
+  "QWen-LLM": {
+   "correct": 0.005704365079365079,
+   "undecided": 0.1111111111111111,
+   "violated": 0.7481060606060606
+  }
+ },
+ "duplicate_pairs_majority": {
+  "DS+Jev": [
+   "F04:SC02~SC03:duplicate",
+   "F07:SC01~SC02:duplicate",
+   "F20:SC01~F21:SC01:duplicate"
+  ],
+  "DS-LLM": [
+   "F04:SC02~SC03:duplicate",
+   "F05:SC01~SC02:duplicate",
+   "F07:SC01~SC02:duplicate",
+   "F16:SC01~SC03:duplicate",
+   "F20:SC01~F21:SC01:duplicate"
+  ],
+  "GPT+Jev": [
+   "F04:SC02~SC03:duplicate",
+   "F07:SC01~SC02:duplicate",
+   "F20:SC01~F21:SC01:duplicate"
+  ],
+  "GPT-LLM": [
+   "F04:SC02~SC03:duplicate",
+   "F07:SC01~SC02:duplicate"
+  ],
+  "QWen+Jev": [
+   "F04:SC02~SC03:duplicate",
+   "F07:SC01~SC02:duplicate",
+   "F20:SC01~F21:SC01:duplicate"
+  ],
+  "QWen-LLM": [
+   "F04:SC02~SC03:duplicate",
+   "F07:SC01~SC02:duplicate",
+   "F20:SC01~F21:SC01:duplicate"
+  ]
+ },
+ "jev_noise": {
+  "direct_flip_margin": {
+   "DS+Jev": 0.033299999999999996,
+   "GPT+Jev": 0.046699999999999964,
+   "QWen+Jev": 0.046699999999999964,
+   "all_nine": 0.06000000000000005
+  },
+  "items": 1676,
+  "label_differs": 47,
+  "label_differs_band_edge": 8,
+  "label_differs_jev_only": 0,
+  "max_spread": 0.1366,
+  "mean_p_max": 0.6751888888888888,
+  "mean_p_min": 0.3307333333333333,
+  "median_spread": 0.010000000000000002,
+  "p99_spread": 0.07340000000000002
+ },
+ "jev_zones": {
+  "correct": 1344,
+  "undecided": 156,
+  "violated": 176
+ },
+ "llm_on_undecided": {
+  "DS+Jev": {
+   "decided_in_all_runs": 147,
+   "runs": [
+    {
+     "agrees_with_jev_leaning": 0.7278481012658228,
+     "distinct_reasons": 152,
+     "items": 158,
+     "no_defect_share": 0.8607594936708861,
+     "run": "DS+Jev r1",
+     "words_per_reason": 12.424050632911392
+    },
+    {
+     "agrees_with_jev_leaning": 0.6792452830188679,
+     "distinct_reasons": 151,
+     "items": 159,
+     "no_defect_share": 0.9371069182389937,
+     "run": "DS+Jev r2",
+     "words_per_reason": 12.50314465408805
+    },
+    {
+     "agrees_with_jev_leaning": 0.6645161290322581,
+     "distinct_reasons": 148,
+     "items": 155,
+     "no_defect_share": 0.9354838709677419,
+     "run": "DS+Jev r3",
+     "words_per_reason": 13.619354838709677
+    }
+   ],
+   "unanimous": 132
+  },
+  "GPT+Jev": {
+   "decided_in_all_runs": 145,
+   "runs": [
+    {
+     "agrees_with_jev_leaning": 0.7070063694267515,
+     "distinct_reasons": 151,
+     "items": 157,
+     "no_defect_share": 0.8471337579617835,
+     "run": "GPT+Jev r1",
+     "words_per_reason": 13.35031847133758
+    },
+    {
+     "agrees_with_jev_leaning": 0.6797385620915033,
+     "distinct_reasons": 145,
+     "items": 153,
+     "no_defect_share": 0.8300653594771242,
+     "run": "GPT+Jev r2",
+     "words_per_reason": 13.444444444444445
+    },
+    {
+     "agrees_with_jev_leaning": 0.6878980891719745,
+     "distinct_reasons": 151,
+     "items": 157,
+     "no_defect_share": 0.8471337579617835,
+     "run": "GPT+Jev r3",
+     "words_per_reason": 13.426751592356688
+    }
+   ],
+   "unanimous": 139
+  },
+  "QWen+Jev": {
+   "decided_in_all_runs": 145,
+   "runs": [
+    {
+     "agrees_with_jev_leaning": 0.7272727272727273,
+     "distinct_reasons": 140,
+     "items": 154,
+     "no_defect_share": 0.8766233766233766,
+     "run": "QWen+Jev r1",
+     "words_per_reason": 17.77922077922078
+    },
+    {
+     "agrees_with_jev_leaning": 0.7266666666666667,
+     "distinct_reasons": 144,
+     "items": 150,
+     "no_defect_share": 0.8466666666666667,
+     "run": "QWen+Jev r2",
+     "words_per_reason": 15.846666666666666
+    },
+    {
+     "agrees_with_jev_leaning": 0.7848101265822784,
+     "distinct_reasons": 152,
+     "items": 158,
+     "no_defect_share": 0.8417721518987342,
+     "run": "QWen+Jev r3",
+     "words_per_reason": 17.924050632911392
+    }
+   ],
+   "unanimous": 122
+  }
+ },
+ "llm_only_reasons": {
+  "DS-LLM": [
+   {
+    "defect_labels": 139,
+    "distinct": 102,
+    "max_reuse": 2,
+    "run": "DS-LLM r1",
+    "with_reason": 103,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 17.50485436893204
+   },
+   {
+    "defect_labels": 132,
+    "distinct": 96,
+    "max_reuse": 1,
+    "run": "DS-LLM r2",
+    "with_reason": 96,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 16.8125
+   },
+   {
+    "defect_labels": 132,
+    "distinct": 94,
+    "max_reuse": 2,
+    "run": "DS-LLM r3",
+    "with_reason": 96,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 17.229166666666668
+   }
+  ],
+  "GPT-LLM": [
+   {
+    "defect_labels": 156,
+    "distinct": 120,
+    "max_reuse": 1,
+    "run": "GPT-LLM r1",
+    "with_reason": 120,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 11.766666666666667
+   },
+   {
+    "defect_labels": 157,
+    "distinct": 121,
+    "max_reuse": 1,
+    "run": "GPT-LLM r2",
+    "with_reason": 121,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 12.50413223140496
+   },
+   {
+    "defect_labels": 143,
+    "distinct": 107,
+    "max_reuse": 1,
+    "run": "GPT-LLM r3",
+    "with_reason": 107,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 11.0
+   }
+  ],
+  "QWen-LLM": [
+   {
+    "defect_labels": 139,
+    "distinct": 102,
+    "max_reuse": 2,
+    "run": "QWen-LLM r1",
+    "with_reason": 103,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 14.184466019417476
+   },
+   {
+    "defect_labels": 165,
+    "distinct": 125,
+    "max_reuse": 3,
+    "run": "QWen-LLM r2",
+    "with_reason": 129,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 13.44186046511628
+   },
+   {
+    "defect_labels": 166,
+    "distinct": 130,
+    "max_reuse": 1,
+    "run": "QWen-LLM r3",
+    "with_reason": 130,
+    "without_reason_questions": {
+     "establishes": 36
+    },
+    "words": 16.56153846153846
+   }
+  ]
+ },
+ "nine_run_unanimity": {
+  "qabage-gherkin-jev": {
+   "differ": 21,
+   "of": 400,
+   "unanimous": 379
+  },
+  "qabage-gherkin-llm": {
+   "differ": 64,
+   "of": 400,
+   "unanimous": 336
+  }
+ },
+ "qwen": {
+  "comparisons": {
+   "DS+Jev vs QWen+Jev": {
+    "items": 18,
+    "items_by_question": {
+     "imperative": 1,
+     "jargon": 4,
+     "multi_purpose_events": 1,
+     "purpose_unidentifiable": 2,
+     "unstated_starting_state": 3,
+     "vague": 7
+    },
+    "left_stricter": 4,
+    "right_stricter": 14,
+    "verdicts": {
+     "Clarity": 3,
+     "Completeness": 2,
+     "Essentiality": 0,
+     "Focus": 0,
+     "Integrity": 0,
+     "Singularity": 1,
+     "Ubiquity": 0,
+     "Uniqueness": 0
+    },
+    "verdicts_total": 6
+   },
+   "DS-LLM vs QWen-LLM": {
+    "items": 31,
+    "items_by_question": {
+     "duplicate": 2,
+     "imperative": 4,
+     "jargon": 5,
+     "multi_purpose_events": 1,
+     "separate_result": 1,
+     "ungrounded_reference": 2,
+     "unstated_starting_state": 1,
+     "vague": 15
+    },
+    "left_stricter": 7,
+    "right_stricter": 24,
+    "verdicts": {
+     "Clarity": 6,
+     "Completeness": 2,
+     "Essentiality": 0,
+     "Focus": 4,
+     "Integrity": 0,
+     "Singularity": 2,
+     "Ubiquity": 0,
+     "Uniqueness": 4
+    },
+    "verdicts_total": 18
+   },
+   "GPT+Jev vs QWen+Jev": {
+    "items": 20,
+    "items_by_question": {
+     "imperative": 1,
+     "jargon": 5,
+     "multi_purpose_events": 1,
+     "purpose_unidentifiable": 2,
+     "unstated_starting_state": 6,
+     "vague": 5
+    },
+    "left_stricter": 12,
+    "right_stricter": 8,
+    "verdicts": {
+     "Clarity": 4,
+     "Completeness": 5,
+     "Essentiality": 0,
+     "Focus": 0,
+     "Integrity": 0,
+     "Singularity": 1,
+     "Ubiquity": 0,
+     "Uniqueness": 0
+    },
+    "verdicts_total": 10
+   },
+   "GPT-LLM vs QWen-LLM": {
+    "items": 43,
+    "items_by_question": {
+     "duplicate": 1,
+     "imperative": 10,
+     "jargon": 5,
+     "multi_purpose_events": 1,
+     "new_action": 1,
+     "purpose_unidentifiable": 2,
+     "separate_result": 2,
+     "titles_same": 1,
+     "ungrounded_reference": 2,
+     "unstated_starting_state": 12,
+     "vague": 6
+    },
+    "left_stricter": 24,
+    "right_stricter": 19,
+    "verdicts": {
+     "Clarity": 5,
+     "Completeness": 14,
+     "Essentiality": 1,
+     "Focus": 6,
+     "Integrity": 0,
+     "Singularity": 3,
+     "Ubiquity": 0,
+     "Uniqueness": 0
+    },
+    "verdicts_total": 29
+   },
+   "QWen-LLM vs QWen+Jev": {
+    "items": 62,
+    "items_by_question": {
+     "given_action": 1,
+     "imperative": 15,
+     "jargon": 8,
+     "multi_purpose_events": 1,
+     "purpose_unidentifiable": 7,
+     "same_concept": 1,
+     "separate_result": 7,
+     "titles_same": 1,
+     "ungrounded_reference": 7,
+     "unstated_starting_state": 6,
+     "vague": 8
+    },
+    "left_stricter": 7,
+    "right_stricter": 55,
+    "verdicts": {
+     "Clarity": 8,
+     "Completeness": 11,
+     "Essentiality": 1,
+     "Focus": 8,
+     "Integrity": 0,
+     "Singularity": 1,
+     "Ubiquity": 1,
+     "Uniqueness": 0
+    },
+    "verdicts_total": 30
+   }
+  },
+  "costs": {
+   "QWen+Jev": [
+    {
+     "agent_api_seconds": 1289,
+     "agent_cost_note": true,
+     "agent_cost_usd": 4.64,
+     "agent_wall_seconds": 1435,
+     "chat_export": "QWen_3.8_Next_High-Jev-eval_run_1/2026-10-13-122850-command-messageqabage-gherkin-jevcommand-mess.txt",
+     "chat_export_sha256": "f9b6ce7eaad0b8a4a12434241f37acae090f653b7ca0682b2600a30efa9c800f",
+     "jev_cost_usd": 0.062451,
+     "run": "QWen+Jev r1"
+    },
+    {
+     "agent_api_seconds": 1302,
+     "agent_cost_note": true,
+     "agent_cost_usd": 3.85,
+     "agent_wall_seconds": 1525,
+     "chat_export": "QWen_3.8_Next_High-Jev-eval_run_2/2026-10-13-123036-command-messageqabage-gherkin-jevcommand-mess.txt",
+     "chat_export_sha256": "637905b07bb41fdb51083f6d3fee4955d764561bdcbe59a724363ad7391a07c3",
+     "jev_cost_usd": 0.062451,
+     "run": "QWen+Jev r2"
+    },
+    {
+     "agent_api_seconds": 1138,
+     "agent_cost_note": true,
+     "agent_cost_usd": 5.44,
+     "agent_wall_seconds": 1475,
+     "chat_export": "QWen_3.8_Next_High-Jev-eval_run_3/2026-10-13-122946-command-messageqabage-gherkin-jevcommand-mess.txt",
+     "chat_export_sha256": "bfc36b8fd83034f1ca13cc0a77c2b2cf385b382f066bec1a6e238eceed65ceeb",
+     "jev_cost_usd": 0.062451,
+     "run": "QWen+Jev r3"
+    }
+   ],
+   "QWen-LLM": [
+    {
+     "agent_api_seconds": 3972,
+     "agent_cost_note": true,
+     "agent_cost_usd": 35.3,
+     "agent_wall_seconds": 4217,
+     "chat_export": "QWen_3.8_Next_High-LLM_only-eval_run_1/2026-10-13-140128-command-messageqabage-gherkin-llmcommand-mess.txt",
+     "chat_export_sha256": "e4e09618e66092b75e6c4ef5791eeb58bf6424a01a3964d82bcde87f830f7ed5",
+     "jev_cost_usd": 0,
+     "run": "QWen-LLM r1"
+    },
+    {
+     "agent_api_seconds": 3680,
+     "agent_cost_note": true,
+     "agent_cost_usd": 54.16,
+     "agent_wall_seconds": 3820,
+     "chat_export": "QWen_3.8_Next_High-LLM_only-eval_run_2/2026-10-13-135503-command-messageqabage-gherkin-llmcommand-mess.txt",
+     "chat_export_sha256": "fb3e04cda2bcb5adc12733debb9d5f02efb91a76136a7502e2439a14b379e504",
+     "jev_cost_usd": 0,
+     "run": "QWen-LLM r2"
+    },
+    {
+     "agent_api_seconds": 3415,
+     "agent_cost_note": true,
+     "agent_cost_usd": 59.7,
+     "agent_wall_seconds": 3508,
+     "chat_export": "QWen_3.8_Next_High-LLM_only-eval_run_3/2026-10-13-135017-command-messageqabage-gherkin-llmcommand-mess.txt",
+     "chat_export_sha256": "c4109892c5a7069d3f2933e835cdf6d73ba623bdaa2933aac0623eb1d06188d5",
+     "jev_cost_usd": 0,
+     "run": "QWen-LLM r3"
+    }
+   ]
+  },
+  "judged_items": 1676,
+  "planned_items": 2055,
+  "reviewers": {
+   "QWen+Jev r1": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 33,
+     "assessed": 50,
+     "fn": 15,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen+Jev r2": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 32,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen+Jev r3": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 32,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen-LLM r1": {
+    "Essentiality": {
+     "agree": 37,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 9,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 32,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen-LLM r2": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 18,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen-LLM r3": {
+    "Essentiality": {
+     "agree": 36,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 10,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 18,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 30,
+     "assessed": 36,
+     "fn": 6,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   }
+  },
+  "setups": {
+   "QWen+Jev": {
+    "items_differ": 25,
+    "no_defect_unanimous": 389,
+    "pooled": {
+     "Clarity": {
+      "mean": 43.333333333333336,
+      "runs": [
+       42.0,
+       42.0,
+       46.0
+      ],
+      "sd": 2.309401076758503
+     },
+     "Completeness": {
+      "mean": 65.33333333333333,
+      "runs": [
+       66.0,
+       64.0,
+       66.0
+      ],
+      "sd": 1.1547005383792515
+     },
+     "Essentiality": {
+      "mean": 76.0,
+      "runs": [
+       76.0,
+       76.0,
+       76.0
+      ],
+      "sd": 0.0
+     },
+     "Focus": {
+      "mean": 50.666666666666664,
+      "runs": [
+       52.0,
+       52.0,
+       48.0
+      ],
+      "sd": 2.309401076758503
+     },
+     "Integrity": {
+      "mean": 92.0,
+      "runs": [
+       92.0,
+       92.0,
+       92.0
+      ],
+      "sd": 0.0
+     },
+     "Scenarios with no QABAGE defect": {
+      "mean": 16.0,
+      "runs": [
+       16.0,
+       16.0,
+       16.0
+      ],
+      "sd": 0.0
+     },
+     "Singularity": {
+      "mean": 76.0,
+      "runs": [
+       72.0,
+       78.0,
+       78.0
+      ],
+      "sd": 3.4641016151377544
+     },
+     "Ubiquity": {
+      "mean": 96.66666666666667,
+      "runs": [
+       96.0,
+       96.0,
+       98.0
+      ],
+      "sd": 1.1547005383792515
+     },
+     "Uniqueness": {
+      "mean": 88.90000000000002,
+      "runs": [
+       88.9,
+       88.9,
+       88.9
+      ],
+      "sd": 0.0
+     }
+    },
+    "runs": [
+     "QWen+Jev r1",
+     "QWen+Jev r2",
+     "QWen+Jev r3"
+    ],
+    "verdicts_differ": {
+     "Clarity": 4,
+     "Completeness": 1,
+     "Essentiality": 0,
+     "Focus": 2,
+     "Integrity": 0,
+     "Singularity": 3,
+     "Ubiquity": 1,
+     "Uniqueness": 0
+    },
+    "verdicts_differ_total": 11
+   },
+   "QWen-LLM": {
+    "items_differ": 62,
+    "no_defect_unanimous": 364,
+    "pooled": {
+     "Clarity": {
+      "mean": 48.666666666666664,
+      "runs": [
+       58.0,
+       46.0,
+       42.0
+      ],
+      "sd": 8.32666399786453
+     },
+     "Completeness": {
+      "mean": 86.66666666666667,
+      "runs": [
+       90.0,
+       82.0,
+       88.0
+      ],
+      "sd": 4.163331998932265
+     },
+     "Essentiality": {
+      "mean": 78.0,
+      "runs": [
+       80.0,
+       76.0,
+       78.0
+      ],
+      "sd": 2.0
+     },
+     "Focus": {
+      "mean": 63.333333333333336,
+      "runs": [
+       62.0,
+       72.0,
+       56.0
+      ],
+      "sd": 8.082903768654761
+     },
+     "Integrity": {
+      "mean": 92.0,
+      "runs": [
+       92.0,
+       92.0,
+       92.0
+      ],
+      "sd": 0.0
+     },
+     "Scenarios with no QABAGE defect": {
+      "mean": 16.666666666666668,
+      "runs": [
+       22.0,
+       14.0,
+       14.0
+      ],
+      "sd": 4.618802153517006
+     },
+     "Singularity": {
+      "mean": 79.33333333333333,
+      "runs": [
+       78.0,
+       80.0,
+       80.0
+      ],
+      "sd": 1.1547005383792515
+     },
+     "Ubiquity": {
+      "mean": 95.33333333333333,
+      "runs": [
+       98.0,
+       92.0,
+       96.0
+      ],
+      "sd": 3.0550504633038935
+     },
+     "Uniqueness": {
+      "mean": 87.03333333333335,
+      "runs": [
+       88.9,
+       88.9,
+       83.3
+      ],
+      "sd": 3.2331615074619093
+     }
+    },
+    "runs": [
+     "QWen-LLM r1",
+     "QWen-LLM r2",
+     "QWen-LLM r3"
+    ],
+    "verdicts_differ": {
+     "Clarity": 10,
+     "Completeness": 6,
+     "Essentiality": 2,
+     "Focus": 11,
+     "Integrity": 0,
+     "Singularity": 1,
+     "Ubiquity": 4,
+     "Uniqueness": 2
+    },
+    "verdicts_differ_total": 36
+   }
+  }
+ },
+ "references_jev_confident": [
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 2,
+   "GPT+Jev": 3,
+   "GPT-LLM": 3,
+   "QWen+Jev": 3,
+   "QWen-LLM": 3,
+   "item": "F18:SC01:R1:ungrounded_reference",
+   "jev_p": 0.8385111111111111,
+   "reference": "my database"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 2,
+   "item": "F26:SC01:R2:ungrounded_reference",
+   "jev_p": 0.7792555555555556,
+   "reference": "the HTTP message"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 0,
+   "item": "F29:SC02:R1:ungrounded_reference",
+   "jev_p": 0.747788888888889,
+   "reference": "the post"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 2,
+   "item": "F26:SC02:R2:ungrounded_reference",
+   "jev_p": 0.7448222222222223,
+   "reference": "the HTTP message"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 0,
+   "item": "F08:SC02:R1:ungrounded_reference",
+   "jev_p": 0.7137111111111111,
+   "reference": "The test server"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 0,
+   "item": "F29:SC01:R1:ungrounded_reference",
+   "jev_p": 0.71,
+   "reference": "the post"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 0,
+   "item": "F29:SC03:R1:ungrounded_reference",
+   "jev_p": 0.695188888888889,
+   "reference": "the post"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 0,
+   "item": "F13:SC02:R4:ungrounded_reference",
+   "jev_p": 0.6933444444444444,
+   "reference": "her account importance"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 1,
+   "item": "F25:SC01:R1:ungrounded_reference",
+   "jev_p": 0.6822333333333334,
+   "reference": "the inventory count"
+  },
+  {
+   "DS+Jev": 3,
+   "DS-LLM": 0,
+   "GPT+Jev": 3,
+   "GPT-LLM": 0,
+   "QWen+Jev": 3,
+   "QWen-LLM": 0,
+   "item": "F09:SC02:R2:ungrounded_reference",
+   "jev_p": 0.6688888888888889,
+   "reference": "the icon"
+  }
+ ],
+ "reviewers": {
+  "mapping": {
+   "2": {
+    "excel_scenario": "Empty address book",
+    "file": "address_book.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "3": {
+    "excel_scenario": "Address book with one person",
+    "file": "address_book.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "4": {
+    "excel_scenario": "Home page",
+    "file": "go_to_home_page_display_the_title.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "5": {
+    "excel_scenario": "Leave a comment with all info filled in",
+    "file": "write_comments.feature",
+    "sid": "SC01",
+    "similarity": 0.997
+   },
+   "6": {
+    "excel_scenario": "Leave a comment with name field not filled in",
+    "file": "write_comments.feature",
+    "sid": "SC02",
+    "similarity": 0.998
+   },
+   "7": {
+    "excel_scenario": "Leave a comment without body",
+    "file": "write_comments.feature",
+    "sid": "SC03",
+    "similarity": 1.0
+   },
+   "8": {
+    "excel_scenario": "Change default language",
+    "file": "change_default_language.feature",
+    "sid": "SC01",
+    "similarity": 0.999
+   },
+   "9": {
+    "excel_scenario": "Update default language",
+    "file": "change_default_language.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "10": {
+    "excel_scenario": "Login to gmail using cucumber plugin",
+    "file": "bdd_implementation_using_cucumber.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "11": {
+    "excel_scenario": "Scenario 1",
+    "file": "bdd_implementation_using_cucumber.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "12": {
+    "excel_scenario": "Scenario 2",
+    "file": "bdd_implementation_using_cucumber.feature",
+    "sid": "SC03",
+    "similarity": 1.0
+   },
+   "13": {
+    "excel_scenario": "With valid credentials",
+    "file": "guest_book.feature",
+    "sid": "SC01",
+    "similarity": 0.996
+   },
+   "14": {
+    "excel_scenario": "Add employee record",
+    "file": "test_crud_methods_in_sample_employee_rest_api_testing.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "15": {
+    "excel_scenario": "Update employee record",
+    "file": "test_crud_methods_in_sample_employee_rest_api_testing.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "16": {
+    "excel_scenario": "Get employee record",
+    "file": "test_crud_methods_in_sample_employee_rest_api_testing.feature",
+    "sid": "SC03",
+    "similarity": 1.0
+   },
+   "17": {
+    "excel_scenario": "Delete employee record",
+    "file": "test_crud_methods_in_sample_employee_rest_api_testing.feature",
+    "sid": "SC04",
+    "similarity": 1.0
+   },
+   "18": {
+    "excel_scenario": "Full grounds does not block coffee",
+    "file": "bad_usage.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "19": {
+    "excel_scenario": "Display setting",
+    "file": "can_be_configured.feature",
+    "sid": "SC01",
+    "similarity": 0.994
+   },
+   "20": {
+    "excel_scenario": "Default setting",
+    "file": "can_be_configured.feature",
+    "sid": "SC02",
+    "similarity": 0.994
+   },
+   "21": {
+    "excel_scenario": "Simple use",
+    "file": "serve_coffee_machine.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "22": {
+    "excel_scenario": "No messages are displayed when machine is shut down",
+    "file": "select_internationalisation.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "23": {
+    "excel_scenario": "Messages are based on language",
+    "file": "select_internationalisation.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "24": {
+    "excel_scenario": "Dr. Bill posts to his own blog",
+    "file": "multiple_site_support.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "25": {
+    "excel_scenario": "Dr. Bill tries to post somebody else's blog, and fails",
+    "file": "multiple_site_support.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "26": {
+    "excel_scenario": "Greg posts to a client's blog",
+    "file": "multiple_site_support.feature",
+    "sid": "SC03",
+    "similarity": 1.0
+   },
+   "27": {
+    "excel_scenario": "First use of the day",
+    "file": "overdue_tasks.feature",
+    "sid": "SC01",
+    "similarity": 0.994
+   },
+   "28": {
+    "excel_scenario": "Already used today",
+    "file": "overdue_tasks.feature",
+    "sid": "SC02",
+    "similarity": 0.994
+   },
+   "29": {
+    "excel_scenario": "Missing description",
+    "file": "missing_feature_description.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "30": {
+    "excel_scenario": "Common search",
+    "file": "search_google_with_a_long_task_before.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "31": {
+    "excel_scenario": "Common search",
+    "file": "search_google_with_a_long_task_before.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "32": {
+    "excel_scenario": "Purchase promo coffee",
+    "file": "dark_coffee_should_be_served_in_promo_mugs.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "33": {
+    "excel_scenario": "Coffee should reduce inventory count when purchased",
+    "file": "inventory_counts.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "34": {
+    "excel_scenario": "Buy last coffee",
+    "file": "serve_coffee.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "35": {
+    "excel_scenario": "Buy another coffee",
+    "file": "serve_another_coffee.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "36": {
+    "excel_scenario": "The shop should be closed on Tuesday",
+    "file": "shop_should_be_closed_on_tuesdays.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "37": {
+    "excel_scenario": "Reorder 5 coffees with 0 count on Tuesday",
+    "file": "shop_should_order_more_coffee_on_tuesdays.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "38": {
+    "excel_scenario": "Purchase coffee on Mondays reduces cost if count > 3",
+    "file": "shop_should_reduce_price_of_leftover_coffees_on_mondays.feature",
+    "sid": "SC01",
+    "similarity": 0.987
+   },
+   "39": {
+    "excel_scenario": "The test server is idle and awaits connections",
+    "file": "connecting_a_client.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "40": {
+    "excel_scenario": "The client is instantiated and creates a connection",
+    "file": "connecting_a_client.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "41": {
+    "excel_scenario": "Eric wants to withdraw money from his bank account \nat an ATM",
+    "file": "atm.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "42": {
+    "excel_scenario": "A user attempts to withdraw more money than they have in their account",
+    "file": "atm.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "43": {
+    "excel_scenario": "Response status code matches",
+    "file": "status_code.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "44": {
+    "excel_scenario": "Response status code is different",
+    "file": "status_code.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "45": {
+    "excel_scenario": "Creating a new customer contact",
+    "file": "creating_new_contacts.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "46": {
+    "excel_scenario": "Create a new premium customer aacount",
+    "file": "creating_new_contacts.feature",
+    "sid": "SC02",
+    "similarity": 0.981
+   },
+   "47": {
+    "excel_scenario": "Successful account creation",
+    "file": "user_is_able_to_create_an_account.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "48": {
+    "excel_scenario": "Bob transfers 10 XEM to Jill",
+    "file": "can_bob_transfer_1_assets_to_jill.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "49": {
+    "excel_scenario": "An account harvest a block",
+    "file": "harvest_a_block.feature",
+    "sid": "SC01",
+    "similarity": 1.0
+   },
+   "50": {
+    "excel_scenario": "An remote account harvests a block",
+    "file": "harvest_a_block.feature",
+    "sid": "SC02",
+    "similarity": 1.0
+   },
+   "51": {
+    "excel_scenario": "An account tries to harvest a block without having enough\n harvesting asset",
+    "file": "harvest_a_block.feature",
+    "sid": "SC03",
+    "similarity": 1.0
+   }
+  },
+  "reviewer_violations": {
+   "Essentiality": 5,
+   "Integrity": 4,
+   "Singularity": 27,
+   "Uniqueness": 14
+  },
+  "runs": {
+   "DS+Jev r1": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "DS+Jev r2": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "DS+Jev r3": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 32,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "DS-LLM r1": {
+    "Essentiality": {
+     "agree": 36,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 10,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 32,
+     "assessed": 36,
+     "fn": 4,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "DS-LLM r2": {
+    "Essentiality": {
+     "agree": 37,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 9,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 32,
+     "assessed": 36,
+     "fn": 4,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "DS-LLM r3": {
+    "Essentiality": {
+     "agree": 36,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 10,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 6,
+     "fp": 2,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "GPT+Jev r1": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "GPT+Jev r2": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "GPT+Jev r3": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "GPT-LLM r1": {
+    "Essentiality": {
+     "agree": 37,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 9,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "GPT-LLM r2": {
+    "Essentiality": {
+     "agree": 37,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 9,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 30,
+     "assessed": 50,
+     "fn": 18,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "GPT-LLM r3": {
+    "Essentiality": {
+     "agree": 37,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 9,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 30,
+     "assessed": 50,
+     "fn": 18,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen+Jev r1": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 33,
+     "assessed": 50,
+     "fn": 15,
+     "fp": 2,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen+Jev r2": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 32,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen+Jev r3": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 32,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen-LLM r1": {
+    "Essentiality": {
+     "agree": 37,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 9,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 32,
+     "assessed": 50,
+     "fn": 17,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen-LLM r2": {
+    "Essentiality": {
+     "agree": 35,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 11,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 18,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 28,
+     "assessed": 36,
+     "fn": 8,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   },
+   "QWen-LLM r3": {
+    "Essentiality": {
+     "agree": 36,
+     "assessed": 50,
+     "fn": 4,
+     "fp": 10,
+     "reviewer_violations_assessed": 5
+    },
+    "Integrity": {
+     "agree": 50,
+     "assessed": 50,
+     "fn": 0,
+     "fp": 0,
+     "reviewer_violations_assessed": 4
+    },
+    "Singularity": {
+     "agree": 31,
+     "assessed": 50,
+     "fn": 18,
+     "fp": 1,
+     "reviewer_violations_assessed": 27
+    },
+    "Uniqueness": {
+     "agree": 30,
+     "assessed": 36,
+     "fn": 6,
+     "fp": 0,
+     "reviewer_violations_assessed": 12
+    }
+   }
+  }
+ },
+ "runs": {
+  "DS+Jev r1": {
+   "file": "deepseek-4.1-flash-jev_eval_run_1/qabage_run_1.json",
+   "files": 29,
+   "finished": "2026-10-06 07:49",
+   "jev_calls": 654,
+   "jev_correct": 1528,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 164,
+   "jev_violated": 187,
+   "jev_wall_s": 30.95,
+   "literals": "exclude",
+   "llm_items": 158,
+   "margin": [
+    0.15
+   ],
+   "model": "DeepSeek v4.1 Flash",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "582c1a865a91dccc88d239baa0aeea4dddabb136d3e318726cd7bb5a30b3ead7",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "DS+Jev r2": {
+   "file": "deepseek-4.1-flash-jev_eval_run_2/qabage_run_2.json",
+   "files": 29,
+   "finished": "2026-10-06 07:51",
+   "jev_calls": 654,
+   "jev_correct": 1523,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 169,
+   "jev_violated": 187,
+   "jev_wall_s": 31.32,
+   "literals": "exclude",
+   "llm_items": 159,
+   "margin": [
+    0.15
+   ],
+   "model": "DeepSeek v4.1 Flash",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "b976a4d214457c5165de6cb4c50fcefdf7d0eac59508865ff527995be8359e93",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "DS+Jev r3": {
+   "file": "deepseek-4.1-flash-jev_eval_run_3/qabage_run_3.json",
+   "files": 29,
+   "finished": "2026-10-06 07:49",
+   "jev_calls": 654,
+   "jev_correct": 1531,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 163,
+   "jev_violated": 185,
+   "jev_wall_s": 31.78,
+   "literals": "exclude",
+   "llm_items": 155,
+   "margin": [
+    0.15
+   ],
+   "model": "DeepSeek v4.1 Flash",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "6a5aa2d17078dad8a8774851634eebb7afd2ad4b75e2b3c7ad400066a660d0ef",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "DS-LLM r1": {
+   "file": "DeepSeek-llm_eval_run_1/qabage-DeepSeek-llm_eval_run_1.json",
+   "files": 29,
+   "finished": "2026-10-06 12:32",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "DeepSeek v4.1 Flash (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "8387f1968a837c2194ddb423df2f4ee94e2adb605db9656c7e84fcd485e3582e",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "DS-LLM r2": {
+   "file": "DeepSeek-llm_eval_run_2/qabage-DeepSeek-llm_eval_run_2.json",
+   "files": 29,
+   "finished": "2026-10-06 13:14",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "DeepSeek v4.1 Flash (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "711522e4c6a14696b66b53f8c35c158c4203dfaf547a059c1ff5a53f31a2daeb",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "DS-LLM r3": {
+   "file": "DeepSeek-llm_eval_run_3/qabage-DeepSeek-llm_eval_run_3.json",
+   "files": 29,
+   "finished": "2026-10-06 12:46",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "DeepSeek v4.1 Flash (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "0992b7df542c69a4c81233268aed70901075328ad38d25b8ae0c9c78ee1b646c",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "GPT+Jev r1": {
+   "file": "Sol-Jev_eval_run_1/qabage_Sol-Jev_run_1.json",
+   "files": 29,
+   "finished": "2026-10-06 10:00",
+   "jev_calls": 654,
+   "jev_correct": 1530,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 164,
+   "jev_violated": 185,
+   "jev_wall_s": 31.43,
+   "literals": "exclude",
+   "llm_items": 157,
+   "margin": [
+    0.15
+   ],
+   "model": "GPT-6.1-Sol (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "262bcdcc95edc9bfedd09a5f9d0c57203625d6c637264e00deb251ad92baa821",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "GPT+Jev r2": {
+   "file": "Sol-Jev_eval_run_2/qabage_Sol-Jev_run_2.json",
+   "files": 29,
+   "finished": "2026-10-06 10:26",
+   "jev_calls": 654,
+   "jev_correct": 1531,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 161,
+   "jev_violated": 187,
+   "jev_wall_s": 28.87,
+   "literals": "exclude",
+   "llm_items": 153,
+   "margin": [
+    0.15
+   ],
+   "model": "GPT-6.1-Sol (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "7499a847537ed41190bbfa926b70a29d76611b52a67503610ad6be90dfa61d26",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "GPT+Jev r3": {
+   "file": "Sol-Jev_eval_run_3/qabage_Sol-Jev_run_3.json",
+   "files": 29,
+   "finished": "2026-10-06 10:36",
+   "jev_calls": 654,
+   "jev_correct": 1529,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 165,
+   "jev_violated": 185,
+   "jev_wall_s": 29.81,
+   "literals": "exclude",
+   "llm_items": 157,
+   "margin": [
+    0.15
+   ],
+   "model": "GPT-6.1-Sol (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "04963efe7bff3c004ae7e10b05ee062d051d2e2bf1967ad7c56953e8a5c5ae52",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "GPT-LLM r1": {
+   "file": "Sol-llm_eval_run_1/qabage-Sol-llm_eval_run_1.json",
+   "files": 29,
+   "finished": "2026-10-06 12:34",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "GPT-6.1-Sol (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "4157e712fe2e15dfa0de19048de4a870d1d3925aea6d950aa50489d181698925",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "GPT-LLM r2": {
+   "file": "Sol-llm_eval_run_2/qabage-Sol-llm_eval_run_2.json",
+   "files": 29,
+   "finished": "2026-10-06 12:48",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "GPT-6.1-Sol (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "577015e5f3a6f49d3b8792e5277f3414b150d8d097a55891485da432ccc64ff4",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "GPT-LLM r3": {
+   "file": "Sol-llm_eval_run_3/qabage-Sol-llm_eval_run_3.json",
+   "files": 29,
+   "finished": "2026-10-06 12:48",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "GPT-6.1-Sol (high)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "800c49b58de039c7776b69ab75fa88f023b37f8b78557a5378e9d65575e35b81",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "QWen+Jev r1": {
+   "file": "QWen_3.8_Next_High-Jev-eval_run_1/qabage.json",
+   "files": 29,
+   "finished": "2026-10-13 12:27",
+   "jev_calls": 654,
+   "jev_correct": 1530,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 162,
+   "jev_violated": 187,
+   "jev_wall_s": 32.95,
+   "literals": "exclude",
+   "llm_items": 154,
+   "margin": [
+    0.15
+   ],
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "4187cb8bb75a9b78aee504871518cf27b56a9d04827e3e1a75a51bc594827e4c",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "QWen+Jev r2": {
+   "file": "QWen_3.8_Next_High-Jev-eval_run_2/qabage.json",
+   "files": 29,
+   "finished": "2026-10-13 12:28",
+   "jev_calls": 654,
+   "jev_correct": 1536,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 157,
+   "jev_violated": 186,
+   "jev_wall_s": 31.79,
+   "literals": "exclude",
+   "llm_items": 150,
+   "margin": [
+    0.15
+   ],
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "6ae9bc06ebd4d000965c76c223f8fe27b79ed4f50632b3efd6314c76907f3fbd",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "QWen+Jev r3": {
+   "file": "QWen_3.8_Next_High-Jev-eval_run_3/qabage.json",
+   "files": 29,
+   "finished": "2026-10-13 12:25",
+   "jev_calls": 654,
+   "jev_correct": 1529,
+   "jev_cost": 0.062451,
+   "jev_failed": 0,
+   "jev_model": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "jev_tokens": 1486932,
+   "jev_undecided": 165,
+   "jev_violated": 185,
+   "jev_wall_s": 31.39,
+   "literals": "exclude",
+   "llm_items": 158,
+   "margin": [
+    0.15
+   ],
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "rule_items": 176,
+   "samples": 3,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "6aa7eca2d2841c667f2f81c7ab1b58508e793ba05ad4ac62c690e5b8a667e05a",
+   "skill": "qabage-gherkin-jev",
+   "suites": 18
+  },
+  "QWen-LLM r1": {
+   "file": "QWen_3.8_Next_High-LLM_only-eval_run_1/qabage.json",
+   "files": 29,
+   "finished": "2026-10-13 13:57",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "3952206bdba2eea582c2d39a8d30ba69877531646e252d683cca5ae4a28e0fca",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "QWen-LLM r2": {
+   "file": "QWen_3.8_Next_High-LLM_only-eval_run_2/qabage.json",
+   "files": 29,
+   "finished": "2026-10-13 13:53",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "372e012613b4e7d163148186c8a134534b7ff204fe450d61f9a74dd56fef4b8f",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  },
+  "QWen-LLM r3": {
+   "file": "QWen_3.8_Next_High-LLM_only-eval_run_3/qabage.json",
+   "files": 29,
+   "finished": "2026-10-13 13:49",
+   "literals": "exclude",
+   "llm_items": 1879,
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "model_items": 1879,
+   "nlp": {
+    "model": "en_core_web_md",
+    "model_version": "3.8.0",
+    "spacy": "3.8.7"
+   },
+   "packets": 45,
+   "reasons": "defects",
+   "rule_items": 176,
+   "scenarios": 50,
+   "scope": "suites",
+   "sha256": "96bb921607fc7d9feaffe25473ed87b0792d9c178b9160dff7259db2c22af756",
+   "skill": "qabage-gherkin-llm",
+   "suites": 18
+  }
+ },
+ "same_planned_items_in_all_runs": true,
+ "setups": {
+  "DS+Jev": {
+   "attributes": {
+    "Clarity": {
+     "mean": 48.0,
+     "range": 0.0,
+     "runs": [
+      48.0,
+      48.0,
+      48.0
+     ],
+     "sd": 0.0
+    },
+    "Completeness": {
+     "mean": 65.33333333333333,
+     "range": 2.0,
+     "runs": [
+      64.0,
+      66.0,
+      66.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Completeness (A) references": {
+     "mean": 75.6,
+     "range": 0.0,
+     "runs": [
+      75.6,
+      75.6,
+      75.6
+     ],
+     "sd": 0.0
+    },
+    "Completeness (B) starting states": {
+     "mean": 83.33333333333333,
+     "range": 2.0,
+     "runs": [
+      82.0,
+      84.0,
+      84.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Essentiality": {
+     "mean": 76.0,
+     "range": 0.0,
+     "runs": [
+      76.0,
+      76.0,
+      76.0
+     ],
+     "sd": 0.0
+    },
+    "Essentiality (b) single event: When": {
+     "mean": 16.7,
+     "range": 0.0,
+     "runs": [
+      16.7,
+      16.7,
+      16.7
+     ],
+     "sd": 0.0
+    },
+    "Focus": {
+     "mean": 50.666666666666664,
+     "range": 4.0,
+     "runs": [
+      48.0,
+      52.0,
+      52.0
+     ],
+     "sd": 2.309401076758503
+    },
+    "Integrity": {
+     "mean": 92.0,
+     "range": 0.0,
+     "runs": [
+      92.0,
+      92.0,
+      92.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity": {
+     "mean": 76.66666666666667,
+     "range": 2.0,
+     "runs": [
+      76.0,
+      76.0,
+      78.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Singularity: separate results in Then": {
+     "mean": 78.0,
+     "range": 0.0,
+     "runs": [
+      78.0,
+      78.0,
+      78.0
+     ],
+     "sd": 0.0
+    },
+    "Steps declarative (not imperative)": {
+     "mean": 70.43333333333334,
+     "range": 2.4000000000000057,
+     "runs": [
+      69.0,
+      71.4,
+      70.9
+     ],
+     "sd": 1.2662279942148418
+    },
+    "Steps not vague": {
+     "mean": 81.63333333333333,
+     "range": 0.5,
+     "runs": [
+      81.8,
+      81.3,
+      81.8
+     ],
+     "sd": 0.28867513459481287
+    },
+    "Steps without jargon": {
+     "mean": 89.63333333333333,
+     "range": 2.3999999999999915,
+     "runs": [
+      88.2,
+      90.1,
+      90.6
+     ],
+     "sd": 1.2662279942148338
+    },
+    "Ubiquity": {
+     "mean": 96.0,
+     "range": 4.0,
+     "runs": [
+      94.0,
+      98.0,
+      96.0
+     ],
+     "sd": 2.0
+    },
+    "Uniqueness": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness (title)": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness across files (suite)": {
+     "mean": 90.90000000000002,
+     "range": 0.0,
+     "runs": [
+      90.9,
+      90.9,
+      90.9
+     ],
+     "sd": 0.0
+    }
+   },
+   "items_differ": 17,
+   "items_differ_by_question": {
+    "imperative": 5,
+    "jargon": 5,
+    "multi_purpose_events": 1,
+    "same_concept": 2,
+    "separate_result": 2,
+    "unstated_starting_state": 1,
+    "vague": 1
+   },
+   "judged_items": 1676,
+   "no_defect": [
+    14.0,
+    16.0,
+    16.0
+   ],
+   "runs": [
+    "DS+Jev r1",
+    "DS+Jev r2",
+    "DS+Jev r3"
+   ],
+   "verdicts_differ": {
+    "Clarity": 0,
+    "Completeness": 1,
+    "Essentiality": 0,
+    "Focus": 2,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 2,
+    "Uniqueness": 0
+   },
+   "verdicts_differ_total": 6
+  },
+  "DS-LLM": {
+   "attributes": {
+    "Clarity": {
+     "mean": 61.333333333333336,
+     "range": 6.0,
+     "runs": [
+      58.0,
+      64.0,
+      62.0
+     ],
+     "sd": 3.0550504633038935
+    },
+    "Completeness": {
+     "mean": 92.66666666666667,
+     "range": 4.0,
+     "runs": [
+      90.0,
+      94.0,
+      94.0
+     ],
+     "sd": 2.309401076758503
+    },
+    "Completeness (A) references": {
+     "mean": 98.39999999999999,
+     "range": 2.4000000000000057,
+     "runs": [
+      97.6,
+      100.0,
+      97.6
+     ],
+     "sd": 1.3856406460551052
+    },
+    "Completeness (B) starting states": {
+     "mean": 94.0,
+     "range": 4.0,
+     "runs": [
+      92.0,
+      94.0,
+      96.0
+     ],
+     "sd": 2.0
+    },
+    "Essentiality": {
+     "mean": 78.66666666666667,
+     "range": 2.0,
+     "runs": [
+      78.0,
+      80.0,
+      78.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Essentiality (b) single event: When": {
+     "mean": 19.466666666666665,
+     "range": 8.3,
+     "runs": [
+      16.7,
+      25.0,
+      16.7
+     ],
+     "sd": 4.792007234273894
+    },
+    "Focus": {
+     "mean": 68.0,
+     "range": 0.0,
+     "runs": [
+      68.0,
+      68.0,
+      68.0
+     ],
+     "sd": 0.0
+    },
+    "Integrity": {
+     "mean": 92.0,
+     "range": 0.0,
+     "runs": [
+      92.0,
+      92.0,
+      92.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity": {
+     "mean": 76.0,
+     "range": 0.0,
+     "runs": [
+      76.0,
+      76.0,
+      76.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity: separate results in Then": {
+     "mean": 78.0,
+     "range": 0.0,
+     "runs": [
+      78.0,
+      78.0,
+      78.0
+     ],
+     "sd": 0.0
+    },
+    "Steps declarative (not imperative)": {
+     "mean": 77.96666666666665,
+     "range": 0.5,
+     "runs": [
+      78.3,
+      77.8,
+      77.8
+     ],
+     "sd": 0.28867513459481287
+    },
+    "Steps not vague": {
+     "mean": 88.2,
+     "range": 2.0,
+     "runs": [
+      87.2,
+      89.2,
+      88.2
+     ],
+     "sd": 1.0
+    },
+    "Steps without jargon": {
+     "mean": 90.3,
+     "range": 1.3999999999999915,
+     "runs": [
+      89.7,
+      90.1,
+      91.1
+     ],
+     "sd": 0.7211102550927944
+    },
+    "Ubiquity": {
+     "mean": 97.33333333333333,
+     "range": 2.0,
+     "runs": [
+      98.0,
+      96.0,
+      98.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Uniqueness": {
+     "mean": 77.8,
+     "range": 0.0,
+     "runs": [
+      77.8,
+      77.8,
+      77.8
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness (title)": {
+     "mean": 81.46666666666665,
+     "range": 5.5,
+     "runs": [
+      83.3,
+      83.3,
+      77.8
+     ],
+     "sd": 3.1754264805429417
+    },
+    "Uniqueness across files (suite)": {
+     "mean": 90.90000000000002,
+     "range": 0.0,
+     "runs": [
+      90.9,
+      90.9,
+      90.9
+     ],
+     "sd": 0.0
+    }
+   },
+   "items_differ": 26,
+   "items_differ_by_question": {
+    "duplicate": 2,
+    "imperative": 3,
+    "jargon": 4,
+    "new_action": 1,
+    "purpose_unidentifiable": 2,
+    "same_concept": 1,
+    "separate_result": 1,
+    "titles_same": 3,
+    "ungrounded_reference": 1,
+    "unstated_starting_state": 3,
+    "vague": 5
+   },
+   "judged_items": 1676,
+   "no_defect": [
+    22.0,
+    24.0,
+    24.0
+   ],
+   "runs": [
+    "DS-LLM r1",
+    "DS-LLM r2",
+    "DS-LLM r3"
+   ],
+   "verdicts_differ": {
+    "Clarity": 3,
+    "Completeness": 3,
+    "Essentiality": 1,
+    "Focus": 4,
+    "Integrity": 0,
+    "Singularity": 0,
+    "Ubiquity": 1,
+    "Uniqueness": 4
+   },
+   "verdicts_differ_total": 16
+  },
+  "GPT+Jev": {
+   "attributes": {
+    "Clarity": {
+     "mean": 47.333333333333336,
+     "range": 2.0,
+     "runs": [
+      48.0,
+      46.0,
+      48.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Completeness": {
+     "mean": 56.0,
+     "range": 4.0,
+     "runs": [
+      58.0,
+      54.0,
+      56.0
+     ],
+     "sd": 2.0
+    },
+    "Completeness (A) references": {
+     "mean": 75.6,
+     "range": 0.0,
+     "runs": [
+      75.6,
+      75.6,
+      75.6
+     ],
+     "sd": 0.0
+    },
+    "Completeness (B) starting states": {
+     "mean": 74.66666666666667,
+     "range": 4.0,
+     "runs": [
+      76.0,
+      72.0,
+      76.0
+     ],
+     "sd": 2.309401076758503
+    },
+    "Essentiality": {
+     "mean": 76.0,
+     "range": 0.0,
+     "runs": [
+      76.0,
+      76.0,
+      76.0
+     ],
+     "sd": 0.0
+    },
+    "Essentiality (b) single event: When": {
+     "mean": 16.7,
+     "range": 0.0,
+     "runs": [
+      16.7,
+      16.7,
+      16.7
+     ],
+     "sd": 0.0
+    },
+    "Focus": {
+     "mean": 52.0,
+     "range": 0.0,
+     "runs": [
+      52.0,
+      52.0,
+      52.0
+     ],
+     "sd": 0.0
+    },
+    "Integrity": {
+     "mean": 92.0,
+     "range": 0.0,
+     "runs": [
+      92.0,
+      92.0,
+      92.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity": {
+     "mean": 76.0,
+     "range": 0.0,
+     "runs": [
+      76.0,
+      76.0,
+      76.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity: separate results in Then": {
+     "mean": 78.0,
+     "range": 0.0,
+     "runs": [
+      78.0,
+      78.0,
+      78.0
+     ],
+     "sd": 0.0
+    },
+    "Steps declarative (not imperative)": {
+     "mean": 70.0,
+     "range": 0.0,
+     "runs": [
+      70.0,
+      70.0,
+      70.0
+     ],
+     "sd": 0.0
+    },
+    "Steps not vague": {
+     "mean": 78.8,
+     "range": 1.0,
+     "runs": [
+      78.3,
+      78.8,
+      79.3
+     ],
+     "sd": 0.5
+    },
+    "Steps without jargon": {
+     "mean": 89.83333333333333,
+     "range": 1.3999999999999915,
+     "runs": [
+      90.6,
+      89.2,
+      89.7
+     ],
+     "sd": 0.7094598884597542
+    },
+    "Ubiquity": {
+     "mean": 96.66666666666667,
+     "range": 2.0,
+     "runs": [
+      96.0,
+      98.0,
+      96.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Uniqueness": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness (title)": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness across files (suite)": {
+     "mean": 90.90000000000002,
+     "range": 0.0,
+     "runs": [
+      90.9,
+      90.9,
+      90.9
+     ],
+     "sd": 0.0
+    }
+   },
+   "items_differ": 11,
+   "items_differ_by_question": {
+    "jargon": 3,
+    "same_concept": 1,
+    "separate_result": 2,
+    "unstated_starting_state": 3,
+    "vague": 2
+   },
+   "judged_items": 1676,
+   "no_defect": [
+    14.0,
+    14.0,
+    14.0
+   ],
+   "runs": [
+    "GPT+Jev r1",
+    "GPT+Jev r2",
+    "GPT+Jev r3"
+   ],
+   "verdicts_differ": {
+    "Clarity": 2,
+    "Completeness": 2,
+    "Essentiality": 0,
+    "Focus": 0,
+    "Integrity": 0,
+    "Singularity": 0,
+    "Ubiquity": 1,
+    "Uniqueness": 0
+   },
+   "verdicts_differ_total": 5
+  },
+  "GPT-LLM": {
+   "attributes": {
+    "Clarity": {
+     "mean": 59.333333333333336,
+     "range": 10.0,
+     "runs": [
+      56.0,
+      56.0,
+      66.0
+     ],
+     "sd": 5.773502691896257
+    },
+    "Completeness": {
+     "mean": 77.33333333333333,
+     "range": 14.0,
+     "runs": [
+      72.0,
+      74.0,
+      86.0
+     ],
+     "sd": 7.571877794400365
+    },
+    "Completeness (A) references": {
+     "mean": 97.59999999999998,
+     "range": 0.0,
+     "runs": [
+      97.6,
+      97.6,
+      97.6
+     ],
+     "sd": 0.0
+    },
+    "Completeness (B) starting states": {
+     "mean": 79.33333333333333,
+     "range": 14.0,
+     "runs": [
+      74.0,
+      76.0,
+      88.0
+     ],
+     "sd": 7.571877794400365
+    },
+    "Essentiality": {
+     "mean": 80.0,
+     "range": 0.0,
+     "runs": [
+      80.0,
+      80.0,
+      80.0
+     ],
+     "sd": 0.0
+    },
+    "Essentiality (b) single event: When": {
+     "mean": 25.0,
+     "range": 0.0,
+     "runs": [
+      25.0,
+      25.0,
+      25.0
+     ],
+     "sd": 0.0
+    },
+    "Focus": {
+     "mean": 56.0,
+     "range": 4.0,
+     "runs": [
+      54.0,
+      56.0,
+      58.0
+     ],
+     "sd": 2.0
+    },
+    "Integrity": {
+     "mean": 92.0,
+     "range": 0.0,
+     "runs": [
+      92.0,
+      92.0,
+      92.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity": {
+     "mean": 77.33333333333333,
+     "range": 2.0,
+     "runs": [
+      76.0,
+      78.0,
+      78.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Singularity: separate results in Then": {
+     "mean": 79.33333333333333,
+     "range": 2.0,
+     "runs": [
+      78.0,
+      80.0,
+      80.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Steps declarative (not imperative)": {
+     "mean": 74.9,
+     "range": 1.0,
+     "runs": [
+      74.4,
+      74.9,
+      75.4
+     ],
+     "sd": 0.5
+    },
+    "Steps not vague": {
+     "mean": 83.73333333333333,
+     "range": 3.4000000000000057,
+     "runs": [
+      84.2,
+      81.8,
+      85.2
+     ],
+     "sd": 1.747378989610824
+    },
+    "Steps without jargon": {
+     "mean": 90.43333333333332,
+     "range": 0.5,
+     "runs": [
+      90.1,
+      90.6,
+      90.6
+     ],
+     "sd": 0.28867513459481287
+    },
+    "Ubiquity": {
+     "mean": 98.0,
+     "range": 0.0,
+     "runs": [
+      98.0,
+      98.0,
+      98.0
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness (title)": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness across files (suite)": {
+     "mean": 100.0,
+     "range": 0.0,
+     "runs": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "sd": 0.0
+    }
+   },
+   "items_differ": 27,
+   "items_differ_by_question": {
+    "imperative": 2,
+    "jargon": 1,
+    "separate_result": 1,
+    "unstated_starting_state": 10,
+    "vague": 13
+   },
+   "judged_items": 1676,
+   "no_defect": [
+    16.0,
+    16.0,
+    22.0
+   ],
+   "runs": [
+    "GPT-LLM r1",
+    "GPT-LLM r2",
+    "GPT-LLM r3"
+   ],
+   "verdicts_differ": {
+    "Clarity": 7,
+    "Completeness": 10,
+    "Essentiality": 0,
+    "Focus": 2,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 0,
+    "Uniqueness": 0
+   },
+   "verdicts_differ_total": 20
+  },
+  "QWen+Jev": {
+   "attributes": {
+    "Clarity": {
+     "mean": 43.333333333333336,
+     "range": 4.0,
+     "runs": [
+      42.0,
+      42.0,
+      46.0
+     ],
+     "sd": 2.309401076758503
+    },
+    "Completeness": {
+     "mean": 65.33333333333333,
+     "range": 2.0,
+     "runs": [
+      66.0,
+      64.0,
+      66.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Completeness (A) references": {
+     "mean": 75.6,
+     "range": 0.0,
+     "runs": [
+      75.6,
+      75.6,
+      75.6
+     ],
+     "sd": 0.0
+    },
+    "Completeness (B) starting states": {
+     "mean": 85.33333333333333,
+     "range": 2.0,
+     "runs": [
+      86.0,
+      84.0,
+      86.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Essentiality": {
+     "mean": 76.0,
+     "range": 0.0,
+     "runs": [
+      76.0,
+      76.0,
+      76.0
+     ],
+     "sd": 0.0
+    },
+    "Essentiality (b) single event: When": {
+     "mean": 16.7,
+     "range": 0.0,
+     "runs": [
+      16.7,
+      16.7,
+      16.7
+     ],
+     "sd": 0.0
+    },
+    "Focus": {
+     "mean": 50.666666666666664,
+     "range": 4.0,
+     "runs": [
+      52.0,
+      52.0,
+      48.0
+     ],
+     "sd": 2.309401076758503
+    },
+    "Integrity": {
+     "mean": 92.0,
+     "range": 0.0,
+     "runs": [
+      92.0,
+      92.0,
+      92.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity": {
+     "mean": 76.0,
+     "range": 6.0,
+     "runs": [
+      72.0,
+      78.0,
+      78.0
+     ],
+     "sd": 3.4641016151377544
+    },
+    "Singularity: separate results in Then": {
+     "mean": 76.66666666666667,
+     "range": 4.0,
+     "runs": [
+      74.0,
+      78.0,
+      78.0
+     ],
+     "sd": 2.309401076758503
+    },
+    "Steps declarative (not imperative)": {
+     "mean": 69.96666666666667,
+     "range": 0.9000000000000057,
+     "runs": [
+      70.0,
+      70.4,
+      69.5
+     ],
+     "sd": 0.45092497528229214
+    },
+    "Steps not vague": {
+     "mean": 78.63333333333333,
+     "range": 3.0,
+     "runs": [
+      80.3,
+      78.3,
+      77.3
+     ],
+     "sd": 1.5275252316519468
+    },
+    "Steps without jargon": {
+     "mean": 89.36666666666667,
+     "range": 0.5,
+     "runs": [
+      89.7,
+      89.2,
+      89.2
+     ],
+     "sd": 0.28867513459481287
+    },
+    "Ubiquity": {
+     "mean": 96.66666666666667,
+     "range": 2.0,
+     "runs": [
+      96.0,
+      96.0,
+      98.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Uniqueness": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness (title)": {
+     "mean": 88.90000000000002,
+     "range": 0.0,
+     "runs": [
+      88.9,
+      88.9,
+      88.9
+     ],
+     "sd": 0.0
+    },
+    "Uniqueness across files (suite)": {
+     "mean": 90.90000000000002,
+     "range": 0.0,
+     "runs": [
+      90.9,
+      90.9,
+      90.9
+     ],
+     "sd": 0.0
+    }
+   },
+   "items_differ": 25,
+   "items_differ_by_question": {
+    "imperative": 3,
+    "jargon": 1,
+    "multi_purpose_events": 1,
+    "purpose_unidentifiable": 3,
+    "same_concept": 1,
+    "separate_result": 3,
+    "unstated_starting_state": 1,
+    "vague": 12
+   },
+   "judged_items": 1676,
+   "no_defect": [
+    16.0,
+    16.0,
+    16.0
+   ],
+   "runs": [
+    "QWen+Jev r1",
+    "QWen+Jev r2",
+    "QWen+Jev r3"
+   ],
+   "verdicts_differ": {
+    "Clarity": 4,
+    "Completeness": 1,
+    "Essentiality": 0,
+    "Focus": 2,
+    "Integrity": 0,
+    "Singularity": 3,
+    "Ubiquity": 1,
+    "Uniqueness": 0
+   },
+   "verdicts_differ_total": 11
+  },
+  "QWen-LLM": {
+   "attributes": {
+    "Clarity": {
+     "mean": 48.666666666666664,
+     "range": 16.0,
+     "runs": [
+      58.0,
+      46.0,
+      42.0
+     ],
+     "sd": 8.32666399786453
+    },
+    "Completeness": {
+     "mean": 86.66666666666667,
+     "range": 8.0,
+     "runs": [
+      90.0,
+      82.0,
+      88.0
+     ],
+     "sd": 4.163331998932265
+    },
+    "Completeness (A) references": {
+     "mean": 93.5,
+     "range": 7.3999999999999915,
+     "runs": [
+      97.6,
+      90.2,
+      92.7
+     ],
+     "sd": 3.7643060449437376
+    },
+    "Completeness (B) starting states": {
+     "mean": 92.0,
+     "range": 4.0,
+     "runs": [
+      92.0,
+      90.0,
+      94.0
+     ],
+     "sd": 2.0
+    },
+    "Essentiality": {
+     "mean": 78.0,
+     "range": 4.0,
+     "runs": [
+      80.0,
+      76.0,
+      78.0
+     ],
+     "sd": 2.0
+    },
+    "Essentiality (b) single event: When": {
+     "mean": 19.466666666666665,
+     "range": 8.3,
+     "runs": [
+      25.0,
+      16.7,
+      16.7
+     ],
+     "sd": 4.792007234273894
+    },
+    "Focus": {
+     "mean": 63.333333333333336,
+     "range": 16.0,
+     "runs": [
+      62.0,
+      72.0,
+      56.0
+     ],
+     "sd": 8.082903768654761
+    },
+    "Integrity": {
+     "mean": 92.0,
+     "range": 0.0,
+     "runs": [
+      92.0,
+      92.0,
+      92.0
+     ],
+     "sd": 0.0
+    },
+    "Singularity": {
+     "mean": 79.33333333333333,
+     "range": 2.0,
+     "runs": [
+      78.0,
+      80.0,
+      80.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Singularity: separate results in Then": {
+     "mean": 79.33333333333333,
+     "range": 2.0,
+     "runs": [
+      78.0,
+      80.0,
+      80.0
+     ],
+     "sd": 1.1547005383792515
+    },
+    "Steps declarative (not imperative)": {
+     "mean": 77.03333333333335,
+     "range": 2.8999999999999915,
+     "runs": [
+      76.4,
+      78.8,
+      75.9
+     ],
+     "sd": 1.5502687938977933
+    },
+    "Steps not vague": {
+     "mean": 80.60000000000001,
+     "range": 7.900000000000006,
+     "runs": [
+      85.2,
+      77.3,
+      79.3
+     ],
+     "sd": 4.107310555582573
+    },
+    "Steps without jargon": {
+     "mean": 88.16666666666667,
+     "range": 3.8999999999999915,
+     "runs": [
+      90.6,
+      87.2,
+      86.7
+     ],
+     "sd": 2.1221058723195956
+    },
+    "Ubiquity": {
+     "mean": 95.33333333333333,
+     "range": 6.0,
+     "runs": [
+      98.0,
+      92.0,
+      96.0
+     ],
+     "sd": 3.0550504633038935
+    },
+    "Uniqueness": {
+     "mean": 87.03333333333335,
+     "range": 5.6000000000000085,
+     "runs": [
+      88.9,
+      88.9,
+      83.3
+     ],
+     "sd": 3.2331615074619093
+    },
+    "Uniqueness (title)": {
+     "mean": 85.16666666666667,
+     "range": 5.6000000000000085,
+     "runs": [
+      83.3,
+      88.9,
+      83.3
+     ],
+     "sd": 3.2331615074619093
+    },
+    "Uniqueness across files (suite)": {
+     "mean": 93.93333333333334,
+     "range": 9.099999999999994,
+     "runs": [
+      90.9,
+      90.9,
+      100.0
+     ],
+     "sd": 5.253887449625591
+    }
+   },
+   "items_differ": 62,
+   "items_differ_by_question": {
+    "duplicate": 2,
+    "extraneous": 1,
+    "imperative": 9,
+    "jargon": 10,
+    "new_action": 1,
+    "purpose_unidentifiable": 4,
+    "same_concept": 4,
+    "separate_result": 1,
+    "titles_same": 1,
+    "ungrounded_reference": 3,
+    "unstated_starting_state": 4,
+    "vague": 22
+   },
+   "judged_items": 1676,
+   "no_defect": [
+    22.0,
+    14.0,
+    14.0
+   ],
+   "runs": [
+    "QWen-LLM r1",
+    "QWen-LLM r2",
+    "QWen-LLM r3"
+   ],
+   "verdicts_differ": {
+    "Clarity": 10,
+    "Completeness": 6,
+    "Essentiality": 2,
+    "Focus": 11,
+    "Integrity": 0,
+    "Singularity": 1,
+    "Ubiquity": 4,
+    "Uniqueness": 2
+   },
+   "verdicts_differ_total": 36
+  }
+ },
+ "warning_verdicts": {
+  "DS+Jev r1": {
+   "Clarity": 11,
+   "Completeness": 23,
+   "Essentiality": 3,
+   "Focus": 14,
+   "Integrity": 0,
+   "Singularity": 4,
+   "Ubiquity": 2,
+   "Uniqueness": 0
+  },
+  "DS+Jev r2": {
+   "Clarity": 12,
+   "Completeness": 23,
+   "Essentiality": 3,
+   "Focus": 14,
+   "Integrity": 0,
+   "Singularity": 4,
+   "Ubiquity": 0,
+   "Uniqueness": 0
+  },
+  "DS+Jev r3": {
+   "Clarity": 11,
+   "Completeness": 22,
+   "Essentiality": 3,
+   "Focus": 13,
+   "Integrity": 0,
+   "Singularity": 5,
+   "Ubiquity": 1,
+   "Uniqueness": 0
+  },
+  "GPT+Jev r1": {
+   "Clarity": 12,
+   "Completeness": 22,
+   "Essentiality": 3,
+   "Focus": 13,
+   "Integrity": 0,
+   "Singularity": 5,
+   "Ubiquity": 1,
+   "Uniqueness": 0
+  },
+  "GPT+Jev r2": {
+   "Clarity": 10,
+   "Completeness": 23,
+   "Essentiality": 3,
+   "Focus": 12,
+   "Integrity": 0,
+   "Singularity": 4,
+   "Ubiquity": 0,
+   "Uniqueness": 0
+  },
+  "GPT+Jev r3": {
+   "Clarity": 12,
+   "Completeness": 22,
+   "Essentiality": 4,
+   "Focus": 13,
+   "Integrity": 0,
+   "Singularity": 5,
+   "Ubiquity": 1,
+   "Uniqueness": 0
+  },
+  "QWen+Jev r1": {
+   "Clarity": 11,
+   "Completeness": 23,
+   "Essentiality": 3,
+   "Focus": 14,
+   "Integrity": 0,
+   "Singularity": 4,
+   "Ubiquity": 1,
+   "Uniqueness": 0
+  },
+  "QWen+Jev r2": {
+   "Clarity": 9,
+   "Completeness": 23,
+   "Essentiality": 3,
+   "Focus": 13,
+   "Integrity": 0,
+   "Singularity": 4,
+   "Ubiquity": 1,
+   "Uniqueness": 0
+  },
+  "QWen+Jev r3": {
+   "Clarity": 10,
+   "Completeness": 22,
+   "Essentiality": 3,
+   "Focus": 15,
+   "Integrity": 0,
+   "Singularity": 5,
+   "Ubiquity": 0,
+   "Uniqueness": 0
+  }
+ }
+}

@@ -1,0 +1,73 @@
+rating_id,input_type,human_covered,human_total,human_hallucinated,human_relevance,human_clarity,human_completeness,human_singularity,human_notes
+R001,requirements,6,6,1,4,3,4,4,Invalid 'Or' step keyword; VCD non-existence turned into a system confirmation.
+R002,requirements,6,6,1,4,3,3,5,OS scenario is tautological (Given restates the Then); 'runs without errors' not in source.
+R003,rfps,5,5,0,5,5,5,5,Clean one-to-one mapping plus the implied non-escalation case.
+R004,user_stories,5,5,0,5,4,4,3,Most scenarios bundle deposit and maintain; familiar-interface Then is subjective.
+R005,user_stories,5,5,0,5,3,3,4,"Every Then is 'I should be able to' - restates the rationale, weakly testable."
+R006,requirements,6,6,0,5,4,5,5,Five separate Feature blocks in one file; steps themselves precise and complete.
+R007,user_stories,5,5,0,5,5,4,5,Deposit and maintain correctly split; VRE-maintain and workflow-tool-deposit missing.
+R008,user_stories,5,5,0,5,3,3,2,"Every scenario bundles deposit and maintain; Thens assert capability, not outcome."
+R009,requirements,6,6,1,5,4,4,4,Three Feature blocks; R4 and R5 bundled into one scenario; 'efficiency information' added.
+R010,user_stories,5,5,0,5,3,3,4,Thens restate the 'so that' clause; submitting an application conflated with teaching.
+R011,rfps,5,5,0,5,4,4,5,No non-escalation case; timeline assertion lacks timestamps.
+R012,user_stories,5,5,0,5,5,4,3,Clear outcome assertions; three scenarios assert both persistence and visibility.
+R013,rfps,5,5,3,4,4,5,4,"Invents notification, removal from the waiting list, and auto-offer to the next applicant."
+R014,requirements,5,6,0,5,3,4,4,R1 not covered; invalid 'Or' steps used twice.
+R015,rfps,5,5,0,5,5,4,4,Follows the RFP clauses one-to-one; no negative cases.
+R016,requirements,5,6,0,5,3,4,5,"R3's either/or rendered as 'either ... And', which inverts the requirement; R1 not covered."
+R017,user_stories,5,5,1,5,3,4,4,UI-level imperative steps throughout; 'pending review' status invented.
+R018,requirements,6,6,0,5,3,4,4,'When the user looks at the interface' is not testable; R3 and R4 merged.
+R019,requirements,5,6,0,5,4,4,5,R1 not covered; three scenarios have no When step.
+R020,rfps,5,5,1,5,3,4,3,Timeline scenario chains two When/Then pairs via invalid 'And when'; supervisor notification invented.
+R021,user_stories,5,5,2,4,4,5,4,Adds required-field validation and submission confirmation that the source never states.
+R022,rfps,5,5,1,5,5,4,4,"Concrete, well-scoped, ordered timeline; supervisor notification not in source."
+R023,requirements,6,6,0,5,4,5,5,Feature blocks nested inside a Feature - will not parse; content otherwise excellent.
+R024,requirements,6,6,0,5,3,4,4,Nested Feature block; R1/R2 and R3/R4 merged; 'user management page' leaks UI.
+R025,requirements,6,6,2,4,5,5,5,Adds a publication-rejection enforcement mechanism absent from the source; otherwise the most thorough.
+R026,user_stories,5,5,0,5,5,5,4,"Covers select, multi-select, deselect and the notification trigger; upload scenario multi-asserts."
+R027,rfps,5,5,0,5,5,5,5,Clean; acceptance and refusal split into separate scenarios.
+R028,user_stories,2,5,0,5,2,2,4,"Thens assert the story's rationale ('a single one-stop shop'), not an outcome; maintain never tested."
+R029,requirements,5,6,0,5,3,3,5,"R2's 'only' constraint dropped, so exclusivity is untested; Given/When inverted in the report scenario."
+R030,user_stories,5,5,1,5,3,4,3,Navigation steps leak UI; submission confirmation invented.
+R031,user_stories,5,5,0,5,4,4,4,'Possibly many at one time' never exercised.
+R032,rfps,5,5,0,5,5,5,5,"Exemplary: data tables, explicit timestamps, and the boundary case at exactly the threshold."
+R033,rfps,5,5,0,5,4,4,4,Acceptance and refusal bundled into a single scenario.
+R034,requirements,6,6,0,5,5,4,5,R3's either/or correctly split into two scenarios; no negative cases.
+R035,user_stories,3,5,0,5,2,2,4,Whens express desires ('When I want to know') rather than actions; select and deselect bundled.
+R036,rfps,5,5,0,5,5,5,5,Includes the negative matching case; multi-Feature file.
+R037,rfps,5,5,0,5,5,4,5,Clean and precise; no negative cases.
+R038,requirements,6,6,0,5,3,4,4,'Should only provide X and only provide Y' is self-contradictory; 'compatible with' weakens R4.
+R039,rfps,5,5,3,4,3,4,2,"Invents notification, unit-availability update and an active-application flag; most scenarios multi-assert."
+R040,rfps,5,5,0,5,5,5,5,"Clean, includes the non-escalation case."
+R041,rfps,5,5,2,5,3,4,2,Final scenario chains two When/Then pairs; error message and status updates invented.
+R042,rfps,5,5,0,5,5,5,5,"Clean; accept and refuse split, duplicate-application negative included."
+R043,requirements,6,6,0,5,5,4,5,Ties assertions back to the UIS; R1/R2 and R3/R4 merged.
+R044,rfps,5,5,0,5,3,3,4,Scenario 1's Then restates its own input; acceptance and refusal collapsed.
+R045,requirements,6,6,0,5,5,5,5,Scenario Outline used correctly; R3 split by unit type.
+R046,rfps,4,5,1,5,3,3,5,(b)'s 'nearest' rule sits in the When and is never asserted; escalation Given is circular.
+R047,rfps,5,5,0,5,3,4,4,Background puts two different actors on two pages at once; 'successfully' hedging throughout.
+R048,requirements,6,6,0,5,3,4,3,First scenario orders Then before When and chains two When/Then pairs.
+R049,rfps,5,5,0,5,3,4,4,Notification scenario is circular - the When asserts the outcome.
+R050,user_stories,2,5,0,3,3,2,4,Every Then checks that a UI section or form exists rather than testing the behaviour.
+R051,user_stories,5,5,0,5,3,3,4,Two Background blocks in one Feature (invalid); deselect never tested.
+R052,user_stories,5,5,1,5,4,4,3,A deposit confirmation is invented and repeated in every scenario; workflow tools not covered.
+R053,rfps,5,5,0,5,5,5,5,Named applicants and explicit ranking; includes the ineligible-but-higher-priority edge case.
+R054,requirements,6,6,0,5,3,4,5,Output wrapped in a stray markdown code fence; scenario 3's Then restates its When.
+R055,user_stories,5,5,0,5,5,5,5,Single and multiple subscribe/unsubscribe all covered; precise throughout.
+R056,requirements,5,6,2,4,5,4,5,Invents system-side validation and an alternative-evidence feature; R1 not covered.
+R057,user_stories,5,5,0,5,5,5,3,"Thorough, but the last two scenarios each chain two When/Then pairs."
+R058,rfps,5,5,0,5,5,4,5,Concise and clean; no negative cases.
+R059,rfps,5,5,3,4,3,4,4,Escalation reinterpreted as a priority increase; error message and call-taker notification invented.
+R060,user_stories,2,5,2,3,4,2,3,Pure/VRE scenarios test a redirect-and-prepopulate flow the source never mentions; familiar-UI story untested.
+R061,requirements,6,6,0,5,5,4,5,Two Feature blocks; R3 and R4 merged; includes the duplicate negative.
+R062,user_stories,5,5,0,5,5,4,5,Concrete named examples and data tables; subscription state tested but delivery is not.
+R063,rfps,5,5,0,5,5,4,5,Concrete skill tables throughout; no negative matching case.
+R064,requirements,6,6,0,5,4,4,5,R3 and R4 merged; 'Given the system is initialized' is a vague precondition.
+R065,rfps,5,5,1,5,4,4,5,"Skills inferred from the uploaded CV, which the source does not state."
+R066,user_stories,5,5,0,5,5,4,4,Clean; each scenario asserts both persistence and visibility.
+R067,requirements,6,6,1,5,3,4,5,Six Feature blocks; steps are subjectless fragments; 'efficiency report' invented.
+R068,user_stories,5,5,1,5,4,3,5,"'Submitted for review' invented; assertions limited to display, no persistence."
+R069,user_stories,4,5,2,5,2,3,2,Every Then asserts a capability rather than an outcome; three assertions per scenario.
+R070,requirements,5,6,0,5,3,4,5,R3's either/or rendered as a conjunction; scenario 2's Given and When are out of order.
+R071,user_stories,5,5,0,5,4,5,3,Most complete channel coverage of the deposit set; every scenario bundles deposit and maintain.
+R072,requirements,5,6,0,5,3,3,5,R1 appears only as a Background precondition and is never asserted; R3/R4 merged.

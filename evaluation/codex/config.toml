@@ -1,0 +1,7 @@
+# The container itself is the sandbox: a non-root user behind an iptables
+# egress firewall (see entrypoint.sh). Codex's own Landlock/seccomp sandbox is
+# therefore disabled so it does not conflict with Docker confinement, mirroring
+# Claude Code's --dangerously-skip-permissions in this harness.
+# Do not use this config outside an externally sandboxed environment.
+approval_policy = "never"
+sandbox_mode = "danger-full-access"

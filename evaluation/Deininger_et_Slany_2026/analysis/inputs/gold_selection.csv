@@ -1,0 +1,31 @@
+item_id,input_type,source_dataset,provenance
+us_0001,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0003,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0005,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0007,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0009,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0011,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0013,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0015,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0017,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+us_0019,user_stories,Dalpiaz user stories (Zenodo 13880060),real
+req_0001,requirements,PURE (Zenodo 1414117),real
+req_0003,requirements,PURE (Zenodo 1414117),real
+req_0005,requirements,PURE (Zenodo 1414117),real
+req_0007,requirements,PURE (Zenodo 1414117),real
+req_0009,requirements,PURE (Zenodo 1414117),real
+req_0011,requirements,PURE (Zenodo 1414117),real
+req_0013,requirements,PURE (Zenodo 1414117),real
+req_0015,requirements,PURE (Zenodo 1414117),real
+req_0017,requirements,PURE (Zenodo 1414117),real
+req_0019,requirements,PURE (Zenodo 1414117),real
+rfp_0001,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0003,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0005,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0007,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0009,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0011,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0013,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0015,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0017,rfps,constructed (no public RFP->Gherkin dataset exists),constructed
+rfp_0019,rfps,constructed (no public RFP->Gherkin dataset exists),constructed

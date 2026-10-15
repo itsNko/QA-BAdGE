@@ -1,0 +1,64 @@
+x-eval-base: &eval-base
+  build: .
+  cap_add:
+    - NET_ADMIN  # Needed for iptables execution
+  tty: true
+  stdin_open: true
+  environment:
+    - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+    - ANTHROPIC_AUTH_TOKEN=${ANTHROPIC_AUTH_TOKEN}
+    - ANTHROPIC_BASE_URL=${ANTHROPIC_BASE_URL}
+    - JEV_ROUTE=${JEV_ROUTE}
+    - ANTHROPIC_MODEL=${ANTHROPIC_MODEL}
+    - ANTHROPIC_DEFAULT_OPUS_MODEL=${ANTHROPIC_DEFAULT_OPUS_MODEL}
+    - ANTHROPIC_DEFAULT_SONNET_MODEL=${ANTHROPIC_DEFAULT_SONNET_MODEL}
+    - ANTHROPIC_DEFAULT_HAIKU_MODEL=${ANTHROPIC_DEFAULT_HAIKU_MODEL}
+    - CLAUDE_CODE_SUBAGENT_MODEL=${CLAUDE_CODE_SUBAGENT_MODEL}
+    - CODEX_HOME=/home/claudeuser/.codex
+  command: tail -f /dev/null
+  volumes:
+    # Host ChatGPT credentials, seeded into CODEX_HOME by entrypoint.sh
+    - &codex-auth ${CODEX_AUTH_DIR:-${HOME}/.codex}:/seed/codex:ro
+
+services:
+  eval-worker-1:
+    <<: *eval-base
+    container_name: eval-worker-1
+    volumes:
+      - *codex-auth
+      - ./Deininger/deininger-DeepSeek_v4.1_Flash_High-LLM_only-run_1:/app
+
+  eval-worker-2:
+    <<: *eval-base
+    container_name: eval-worker-2
+    volumes:
+      - *codex-auth
+      - ./Deininger/deininger-DeepSeek_v4.1_Flash_High-LLM_only-run_2:/app
+
+  eval-worker-3:
+    <<: *eval-base
+    container_name: eval-worker-3
+    volumes:
+      - *codex-auth
+      - ./Deininger/deininger-DeepSeek_v4.1_Flash_High-LLM_only-run_3:/app
+
+  # eval-worker-4:
+  #   <<: *eval-base
+  #   container_name: eval-worker-4
+  #   volumes:
+  #     - *codex-auth
+  #     - ./Deininger/deininger-Sol_6.1_High-Jev-run_2:/app
+
+  # eval-worker-5:
+  #   <<: *eval-base
+  #   container_name: eval-worker-5
+  #   volumes:
+  #     - *codex-auth
+  #     - ./Deininger/deininger-Sol_6.1_High-Jev-run_3:/app
+
+  # eval-worker-6:
+  #   <<: *eval-base
+  #   container_name: eval-worker-6
+  #   volumes:
+  #     - *codex-auth
+  #     - ./Deininger/deininger-Sol_6.1_High-LLM_only-run_3:/app

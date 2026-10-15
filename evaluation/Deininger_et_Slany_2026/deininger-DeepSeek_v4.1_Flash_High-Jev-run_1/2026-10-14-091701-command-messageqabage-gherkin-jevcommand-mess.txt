@@ -1,0 +1,511 @@
+╭─── Claude Code v2.1.197 ─────────────────────────────────────────────────────╮
+│                                                    │ Tips for getting        │
+│                    Welcome back!                   │ started                 │
+│                                                    │ Run /init to create a … │
+│                       ▐▛███▜▌                      │ ─────────────────────── │
+│                      ▝▜█████▛▘                     │ What's new              │
+│                        ▘▘ ▝▝                       │ Added `CLAUDE_CODE_DIS… │
+│                                                    │ Added idle compaction … │
+│  deepseek/deepseek-v4.1-flash · API Usage Billing  │ Added `CLAUDE_CODE_IDL… │
+│                        /app                        │ /release-notes for more │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+❯ /qabage-gherkin-jev Assess the QABAGE quality of features/. Each .feature     
+file is its own suite, so the analysis has to be conducted per file. Exclude    
+the parameters from the analysis.                                               
+
+  Thought for 3s (ctrl+o to expand)
+
+● I'll start by checking the environment, then confirm the analysis parameters
+  (which your arguments already specify).
+
+● Bash(cd /home/claudeuser/.claude/skills/qabage-gherkin-jev && python3
+      scripts/env.py check 2>&1 | tail -30)
+  ⎿  ENV OK — python: /home/claudeuser/.gherkin-quality-metrics/.venv/bin/p
+     ython  |  run the tool with this python.
+     Jev: OPENROUTER_API_KEY is set (route=openrouter). Run `python3 script
+     … +25 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /app
+
+  Thought for 1s, listed 1 directory (ctrl+o to expand)
+
+● Environment is OK. Let me run the Jev selftest (first run in this environment)
+  and peek at the feature files.
+
+● Bash(cd /home/claudeuser/.claude/skills/qabage-gherkin-jev &&
+      /home/claudeuser/.gherkin-quality-metrics/.venv/bin/python
+      scripts/jev_client.py selftest 2>&1 | tail -…)
+  ⎿        },
+           "confidence": 0.61
+         }
+     … +21 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /app
+
+  Thought for 1s, read 1 file (ctrl+o to expand)
+
+● Selftest passed ("LOOKS SANE"). Your arguments already answer the skill's two
+  setup questions: scope = per-file (each .feature is its own suite) and
+  literals = exclude (parameters excluded). Proceeding with those.
+
+● Bash(cd /home/claudeuser/.claude/skills/qabage-gherkin-jev &&
+      /home/claudeuser/.gherkin-quality-metrics/.venv/bin/python
+      scripts/qabage.py prepare /app/features --sc…)
+  ⎿  Prepared 9 file(s), 50 scenario(s), 9 suite(s) (per-file), literals ex
+     clude, en_core_web_md 3.8.0 [0.9s].
+     Rule decisions: 135. Planned Jev: 313 call(s), 2677 question(s), ~663,
+     … +2 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /app
+
+  Thought for 1s (ctrl+o to expand)
+
+● Prepared: 9 files, 50 scenarios, 313 Jev calls (~$0.08). Running Jev now.
+
+● Bash(cd /home/claudeuser/.claude/skills/qabage-gherkin-jev &&
+      /home/claudeuser/.gherkin-quality-metrics/.venv/bin/python
+      scripts/qabage.py jev --work /app/.qabage-wo…)
+  ⎿  Next: answer the review yourself (one read, one write), then `validate
+     ` and `finalize`.
+       packets/review.md (143 review item(s) covering 147, 75 kB)  ->  answ
+     … +5 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /app
+  ⎿  (timeout 10m)
+
+  Thought for 1s (ctrl+o to expand)
+
+● Jev decided 2,677 items (0 failed calls); 147 items are undecided and need my
+  judgment. Reading the review packet.
+
+  Thought for 4m 48s, read 1 file (ctrl+o to expand)
+
+● I've read the packet. Now writing my decisions to answers/review.json in
+  chunks (143 items).
+
+● Write(.qabage-work/answers/review.json)
+  ⎿  Wrote 51 lines to .qabage-work/answers/review.json
+      2   "r1": {"label": "clear", "reason": "The step names a definite a
+        ction, 'the system assigns a unit to the incident', a tester can 
+      3   "r2": {"label": "clear", "reason": "'undergoes one or more stat
+        us changes' names a definite event a tester can observe."},
+        tion threshold' states a definite condition a tester can check."}
+        ,
+        lated' names a definite, checkable result."},cident shall be esca
+      6   "r5": {"label": "clear", "reason": "'before the escalation thre
+        },old is reached' gives a definite condition a tester can check."
+      7   "r6": {"label": "clear", "reason": "'fill out
+     … +95 lines (ctrl+o to expand)
+
+  Thought for 5s (ctrl+o to expand)
+
+● Update(.qabage-work/answers/review.json)
+  ⎿  Added 47 lines
+      47    "r46": {"label": "clear", "reason": "'the admin creates the n
+          ew user with specified role(s)' names a definite action."},
+      48    "r47": {"label": "clear", "reason": "'the new user is found i
+          n the Blitdraft system' states a definite precondition."},
+      49    "r48": {"label": "clear", "reason": "'the depositor uploads t
+          he dataset files' names a definite action a tester can check."}
+          ,
+      50 +  "r49": {"label": "clear", "reason": "'the depositor accesses 
+         +their deposited datasets' names a definite action a tester can 
+         +check."},                                                      
+      51 +  "r50": {"label": "clear", "reason": "'receive a confirmation 
+         +of the deposit' is a checkable result."},                      
+      52 +  "r51": {"label": "clear", "reason": "'uses a Virtual Research
+         + Environment to deposit a dataset' names a definite action."}, 
+      53 +  "r52": {"label": "clear", "reason": "'the depositor uploads t
+         +he dataset files' names a definite action a tester can check."}
+         +,                                                              
+      54 +  "r53": {"label": "clear", "reason": "'accepted for deposit wi
+         +thout requiring conversion' is a checkable result."},          
+      55 +  "r54": {"label": "clear", "reason": "'Given a registered empl
+         +oyer' states a definite precondition a tester can check."},    
+      56 +  "r55": {"label": "clear", "reason": "'vacancy matching is per
+         +formed' names a definite event a tester can check."},          
+      57 +  "r56": {"label": "clear", "reason": "'a registered jobseeker 
+         +is matched to the vacancy' states a checkable condition."},    
+      58 +  "r57": {"label": "same_result", "reason": "'the assignment sh
+         +all be rejected' is the scenario's first result, not an indepen
+         +dent one."},                                                   
+      59 +  "r58": {"label": "same_result", "reason": "'the unit shall re
+         +main assigned only to its original incident' only details the r
+         +ejection already asserted."},                                  
+      60 +  "r59": {"label": "same_result", "reason": "'each status chang
+         +e shall be recorded with its corresponding timestamp' is the fi
+         +rst result."},                                                 
+      61 +  "r60": {"label": "same_result", "reason": "'the recorded time
+         +line shall reflect the full sequence' restates a property of th
+         +e changes already recorded."},                                 
+      62 +  "r61": {"label": "same_result", "reason": "'the system should
+         + reject the new application' is the scenario's first asserted r
+         +esult."},                                                      
+      63 +  "r62": {"label": "same_result", "reason": "'their acceptance 
+         +should be recorded against their application' is the scenario's
+         + first result."},                                              
+      64 +  "r63": {"label": "same_result", "reason": "'it shall include 
+         +the selection, qualification, and non-exclusion criteria' is th
+         +e only result asserted."},                                     
+      65 +  "r64": {"label": "same_result", "reason": "'the link must be 
+         +precisely indicated and mapped' is the scenario's first result.
+         +"},                                                            
+      66 +  "r65": {"label": "same_result", "reason": "'this mapping shou
+         +ld support economic operators' adds no independent checkable re
+         +sult of its own."},                                            
+      67 +  "r66": {"label": "same_result", "reason": "'shall only provid
+         +e temperature values and temperature settings' is the scenario'
+         +s first result."},                                             
+      68 +  "r67": {"label": "same_result", "reason": "'I can access the 
+         +collection and its contents' is the scenario's only asserted re
+         +sult."},                                                       
+      69 +  "r68": {"label": "same_result", "reason": "'the system adds t
+         +he new user' is the scenario's first asserted result."},       
+      70 +  "r69": {"label": "same_result", "reason": "'the dataset shoul
+         +d be successfully deposited' is the scenario's first asserted r
+         +esult."},                                                      
+      71 +  "r70": {"label": "same_result", "reason": "'the changes shoul
+         +d be saved successfully' is the scenario's first asserted resul
+         +t."},                                                          
+      72 +  "r71": {"label": "same_result", "reason": "'the dataset shoul
+         +d be successfully deposited in Pure' is the scenario's first re
+         +sult."},                                                       
+      73 +  "r72": {"label": "same_result", "reason": "'the files should 
+         +be accepted for deposit without requiring conversion' is the fi
+         +rst result."},                                                 
+      74 +  "r73": {"label": "same_result", "reason": "'the vacancy is av
+         +ailable' is the scenario's first asserted result."},           
+      75 +  "r74": {"label": "same_result", "reason": "'the vacancy has t
+         +he required skills' only details the vacancy already asserted a
+         +s available."},                                                
+      76 +  "r75": {"label": "domain_knowledge", "reason": "'my profile p
+         +age' is the ordinary page every site member has, needing no int
+         +roduction."},                                                  
+      77 +  "r76": {"label": "domain_knowledge", "reason": "'my experienc
+         +e' is ordinary profile content any reader of this feature assum
+         +es."},                                                         
+      78 +  "r77": {"label": "domain_knowledge", "reason": "'my profile p
+         +age' is the ordinary page every site member has, needing no int
+         +roduction."},                                                  
+      79 +  "r78": {"label": "domain_knowledge", "reason": "'my profile p
+         +age' is the ordinary page every site member has, needing no int
+         +roduction."},                                                  
+      80 +  "r79": {"label": "domain_knowledge", "reason": "'the link to 
+         +the item' follows from the item introduced in the step just bef
+         +ore."},                                                        
+      81 +  "r80": {"label": "domain_knowledge", "reason": "'the option t
+         +o deposit a dataset' is an ordinary interface element every rea
+         +der assumes."},                                                
+      82 +  "r81": {"label": "domain_knowledge", "reason": "'their origin
+         +al format' is ordinary file language any reader of this feature
+         + assumes."},                                                   
+      83 +  "r82": {"label": "same_data_varies", "reason": "The Practitio
+         +ner and Trainer scenarios share identical context, event and ou
+         +tcome, differing only in the certification."},                 
+      84 +  "r83": {"label": "no_unstated_state", "reason": "'placed on t
+         +he waiting list according to their calculated priority' follows
+         + from the application being processed."},                      
+      85 +  "r84": {"label": "no_unstated_state", "reason": "'removed fro
+         +m the active waiting list' follows from the offer the applicant
+         + already accepted."},                                          
+      86 +  "r85": {"label": "unstated_state", "reason": "'the next appli
+         +cant on the waiting list' presumes other applicants that no ear
+         +lier step states."},                                           
+      87 +  "r86": {"label": "single_purpose", "reason": "The single even
+         +t 'they formally accept the offer' triggers just one behaviour.
+         +"},                                                            
+      88 +  "r87": {"label": "single_purpose", "reason": "The single even
+         +t 'they formally refuse the offer' triggers just one behaviour.
+         +"},                                                            
+      89 +  "r88": {"label": "single_purpose", "reason": "The single even
+         +t 'specifying the requirements' triggers just one behaviour."},
+      90 +  "r89": {"label": "single_purpose", "reason": "'uses a Virtual
+         + Research Environment' and 'uploads the dataset files' are one 
+         +depositing behaviour."},                                       
+      91 +  "r90": {"label": "single_purpose", "reason": "'registers with
+         + declared skills' and 'uploads curriculum vitae' are one regist
+         +ration behaviour."},                                           
+      92 +  "r91": {"label": "purpose_clear", "reason": "The title and st
+         +eps show it validates accounting for countries that do not issu
+         +e documents."},                                                
+      93 +  "r92": {"label": "purpose_clear", "reason": "The steps show i
+         +t validates that the system provides operational reports to the
+         + supervisor."},                                                
+      94 +  "r93": {"label": "purpose_clear", "reason": "The title and st
+         +eps show it validates the Microsoft Windows NT platform require
+         +ment."},                                                       
+      95 +  "r94": {"label": "purpose_clear", "reason": "The steps show i
+         +t validates that the depositor interface is consistent with oth
+         +er systems."},                                                 
+      96 +  "r95": {"label": "no_jargon", "reason": "'the THEMAS system' 
+         +is the domain's own product name, not a technical code identifi
+         +er."},                                                         
+      97    "__END__": true
+      98  }
+
+  Thought for 5s (ctrl+o to expand)
+
+● Update(.qabage-work/answers/review.json)
+  ⎿  Added 48 lines
+       94    "r93": {"label": "purpose_clear", "reason": "The title and s
+           teps show it validates the Microsoft Windows NT platform requi
+           rement."},
+       95    "r94": {"label": "purpose_clear", "reason": "The steps show 
+           it validates that the depositor interface is consistent with o
+           ther systems."},
+       96    "r95": {"label": "no_jargon", "reason": "'the THEMAS system'
+            is the domain's own product name, not a technical code identi
+           fier."},
+       97 +  "r96": {"label": "no_jargon", "reason": "'thermostat' and 'T
+          +HEMAS system' are domain hardware and product words, not techn
+          +ical jargon."},                                               
+       98 +  "r97": {"label": "no_jargon", "reason": "'queries the thermo
+          +stat for data' uses ordinary domain words, not code or protoco
+          +l terms."},                                                   
+       99 +  "r98": {"label": "no_jargon", "reason": "'the THEMAS system 
+          +is deployed' is the domain's product name, not technical jargo
+          +n."},                                                         
+      100 +  "r99": {"label": "no_jargon", "reason": "'Microsoft Windows 
+          +NT operating system' is a product name a business stakeholder 
+          +knows."},                                                     
+      101 +  "r100": {"label": "no_jargon", "reason": "'the THEMAS system
+          + is deployed' is the domain's product name, not technical jarg
+          +on."},                                                        
+      102 +  "r101": {"label": "no_jargon", "reason": "'internal process 
+          +communications' is domain system terminology, not a code ident
+          +ifier."},                                                     
+      103 +  "r102": {"label": "no_jargon", "reason": "'a thermostat is c
+          +onnected to the THEMAS system' uses domain words, not technica
+          +l jargon."},                                                  
+      104 +  "r103": {"label": "no_jargon", "reason": "'communicates with
+          + the thermostat' uses ordinary domain words, not technical ter
+          +ms."},                                                        
+      105 +  "r104": {"label": "no_jargon", "reason": "'a heating or cool
+          +ing unit' is a domain device name, not technical jargon."},   
+      106 +  "r105": {"label": "no_jargon", "reason": "'communicates with
+          + the heating or cooling unit' uses domain device words, not ja
+          +rgon."},                                                      
+      107 +  "r106": {"label": "no_jargon", "reason": "'registers with de
+          +clared skills' uses ordinary recruitment words, not technical 
+          +jargon."},                                                    
+      108 +  "r107": {"label": "no_jargon", "reason": "'posts a vacancy w
+          +ith required skills' uses ordinary recruitment words, not jarg
+          +on."},                                                        
+      109 +  "r108": {"label": "no_jargon", "reason": "'the vacancy has t
+          +he required skills' uses ordinary recruitment words, not jargo
+          +n."},                                                         
+      110 +  "r109": {"label": "no_jargon", "reason": "'a registered jobs
+          +eeker with declared skills' uses ordinary recruitment words, n
+          +ot jargon."},                                                 
+      111 +  "r110": {"label": "declarative", "reason": "'attempts to det
+          +ermine whether the unit realized the signal' describes what th
+          +e system does."},                                             
+      112 +  "r111": {"label": "declarative", "reason": "'shall operate o
+          +n the Microsoft Windows NT operating system' states what the s
+          +ystem does."},                                                
+      113 +  "r112": {"label": "imperative", "reason": "'uploads the data
+          +set files' describes how the user operates the interface to de
+          +posit."},                                                     
+      114 +  "r113": {"label": "imperative", "reason": "'chooses to depos
+          +it a dataset through Pure' names the interface route the user 
+          +operates."},                                                  
+      115 +  "r114": {"label": "imperative", "reason": "'uses a Virtual R
+          +esearch Environment to deposit' names the interface route the 
+          +user operates."},                                             
+      116 +  "r115": {"label": "imperative", "reason": "'uploads files in
+          + their original format' describes how the user operates the in
+          +terface."},                                                   
+      117 +  "r116": {"label": "essential", "reason": "'without requiring
+          + conversion' is part of the asserted outcome, not extra materi
+          +al."},                                                        
+      118 +  "r117": {"label": "state", "reason": "'a registered employer
+          + posted the vacancy' is a state reached before this scenario's
+          + event."},                                                    
+      119 +  "r118": {"label": "distinct_concept", "reason": "'descriptio
+          +n' is the saved content while 'description field' is the input
+          + control."},                                                  
+      120 +  "r119": {"label": "distinct_concept", "reason": "'descriptio
+          +n' is the profile text while 'detail' names the additional pro
+          +file details."},                                              
+      121 +  "r120": {"label": "distinct_concept", "reason": "'descriptio
+          +n' is the entered text while 'experience' names the member's b
+          +ackground."},                                                 
+      122 +  "r121": {"label": "distinct_concept", "reason": "'descriptio
+          +n field' is the input control while 'detail' names additional 
+          +profile content."},                                           
+      123 +  "r122": {"label": "distinct_concept", "reason": "'descriptio
+          +n field' is an input control while 'experience' names the memb
+          +er's background."},                                           
+      124 +  "r123": {"label": "distinct_concept", "reason": "'descriptio
+          +n field' is the input control while 'profile detail' names add
+          +ed profile content."},                                        
+      125 +  "r124": {"label": "distinct_concept", "reason": "'way' is a 
+          +generic word, not a second name for the 'description field' co
+          +ncept."},                                                     
+      126 +  "r125": {"label": "distinct_concept", "reason": "'priority' 
+          +is the computed rank while 'priority applicant' names the pers
+          +on holding it."},                                             
+      127 +  "r126": {"label": "distinct_concept", "reason": "'priority a
+          +pplicant' names a ranking while 'recipient' names whoever rece
+          +ives the unit."},                                             
+      128 +  "r127": {"label": "distinct_concept", "reason": "'account' h
+          +ere is part of the idiom 'taken into account', not the 'docume
+          +nt issuance' concept."},                                      
+      129 +  "r128": {"label": "distinct_concept", "reason": "'certificat
+          +e' names a document while 'document issuance' names the act of
+          + issuing."},                                                  
+      130 +  "r129": {"label": "distinct_concept", "reason": "'considerat
+          +ion' appears only in a scenario title about countries, not the
+          + issuing act."},                                              
+      131 +  "r130": {"label": "distinct_concept", "reason": "'document' 
+          +names the paper while 'document issuance' names the act of iss
+          +uing it."},                                                   
+      132 +  "r131": {"label": "distinct_concept", "reason": "'document' 
+          +and 'documentation' differ only in form for the same submitted
+          + papers."},                                                   
+      133 +  "r132": {"label": "distinct_concept", "reason": "'documentat
+          +ion' names papers to submit while 'requirement' names what mus
+          +t be met."},                                                  
+      134 +  "r133": {"label": "synonym", "reason": "'linking individual 
+          +evidences to criteria' and 'this mapping' name the same associ
+          +ation."},                                                     
+      135 +  "r134": {"label": "distinct_concept", "reason": "'system rep
+          +ort' names the requested artifact while 'information' names it
+          +s generic content."},                                         
+      136 +  "r135": {"label": "distinct_concept", "reason": "'process' n
+          +ames the communicating programs while 'process communication' 
+          +names their messaging."},                                     
+      137 +  "r136": {"label": "synonym", "reason": "Within the maintain 
+          +scenario 'makes changes' and 'confirmation of the update' name
+          + the same modification."},                                    
+      138 +  "r137": {"label": "distinct_concept", "reason": "'conversion
+          +' names the act of converting while 'format' names the file pr
+          +operty."},                                                    
+      139 +  "r138": {"label": "distinct_concept", "reason": "'dataset' n
+          +ames the deposited collection while 'file' names the uploaded 
+          +items."},                                                     
+      140 +  "r139": {"label": "distinct_concept", "reason": "'deposit' n
+          +ames the act while 'deposit file' names the files being deposi
+          +ted."},                                                       
+      141 +  "r140": {"label": "distinct_concept", "reason": "'format con
+          +version' is a compound containing 'format', not a second name 
+          +for it."},                                                    
+      142 +  "r141": {"label": "distinct_concept", "reason": "'other Univ
+          +ersity systems' names whole applications while 'user interface
+          +' names the screen."},                                        
+      143 +  "r142": {"label": "distinct_concept", "reason": "'other Univ
+          +ersity systems' names whole applications while 'web interface'
+          + names the screen."},                                         
+      144 +  "r143": {"label": "distinct_concept", "reason": "'jobseeker'
+          + names the person while 'jobseeker register' names the action 
+          +that person performs."},                                      
+      145    "__END__": true
+      146  }
+
+  Thought for 1s (ctrl+o to expand)
+
+● Update(.qabage-work/answers/review.json)
+  ⎿  Added 2 lines, removed 2 lines
+      141    "r140": {"label": "distinct_concept", "reason": "'format con
+           version' is a compound containing 'format', not a second name 
+           for it."},
+      142    "r141": {"label": "distinct_concept", "reason": "'other Univ
+           ersity systems' names whole applications while 'user interface
+           ' names the screen."},
+      143    "r142": {"label": "distinct_concept", "reason": "'other Univ
+           ersity systems' names whole applications while 'web interface'
+            names the screen."},
+      144 -  "r143": {"label": "distinct_concept", "reason": "'jobseeker'
+          - names the person while 'jobseeker register' names the action 
+          -that person performs."},                                      
+      145 -  "__END__": true                                             
+      144 +  "r143": {"label": "distinct_concept", "reason": "'jobseeker'
+          + names the person while 'jobseeker register' names the action 
+          +that person performs."}                                       
+      145 +                                                              
+      146  }
+
+● Bash(cd /home/claudeuser/.claude/skills/qabage-gherkin-jev &&
+      /home/claudeuser/.gherkin-quality-metrics/.venv/bin/python -c "import
+      json;d=json.load(open('/app/.qaba…)
+  ⎿  143 items; last keys: ['r142', 'r143']
+  ⎿  Shell cwd was reset to /app
+
+● JSON is valid with 143 items. Running validate.
+
+● Bash(cd /home/claudeuser/.claude/skills/qabage-gherkin-jev &&
+      /home/claudeuser/.gherkin-quality-metrics/.venv/bin/python
+      scripts/qabage.py validate --work /app/.qaba…)
+  ⎿  OK
+  ⎿  Shell cwd was reset to /app
+
+● Bash(cd /home/claudeuser/.claude/skills/qabage-gherkin-jev &&
+      /home/claudeuser/.gherkin-quality-metrics/.venv/bin/python
+      scripts/qabage.py finalize --work /app/.qaba…)  ⎿  Wrote /app/qabage.json and /app/qabage.xlsx.
+
+     Pooled results (satisfied / assessed; ⚠ = verdicts that depend on an L
+     … +25 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /app
+
+  Thought for 1s, listed 1 directory (ctrl+o to expand)
+
+● Done. QABAGE analysis of features/ — 9 files, each its own suite (per-file
+  scope), parameter literals excluded.
+
+  Outputs: qabage.json and qabage.xlsx (Summary sheet + one sheet per feature,
+  Terms per suite, Method with every question/threshold).
+
+  Pooled attribute results
+
+  ┌─────────────────────────────────┬───────────────┬─────┐
+  │            Attribute            │   Satisfied   │  ⚠  │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Integrity                       │ 98.0% (49/50) │     │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Essentiality                    │ 88.0% (44/50) │ 2   │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Singularity                     │ 68.0% (34/50) │ 6   │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Uniqueness                      │ 92.0% (46/50) │ 2   │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Completeness                    │ 84.0% (42/50) │ 8   │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Clarity                         │ 72.0% (36/50) │ 28  │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Focus                           │ 84.0% (42/50) │ 9   │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Ubiquity                        │ 86.0% (43/50) │ 2   │
+  ├─────────────────────────────────┼───────────────┼─────┤
+  │ Scenarios with no QABAGE defect │ 36.0% (18/50) │     │
+  └─────────────────────────────────┴───────────────┴─────┘
+
+  Sub-measures of note: Essentiality (b) single event, When = 0% (0/5) — every
+  scenario with a countable When action bundles it; Singularity's
+  separate-results-in-Then 68%; Completeness (B) starting states 100%;
+  Uniqueness title 100%; steps not vague 91.7%, declarative 93.9%, no jargon
+  98.3%.
+
+  Run stats: 313 planned → 939 Jev calls (3 samples), 0 failed, ~$0.086, 50.5s;
+  2,677 items (219 violated / 2,302 correct / 156 undecided); 147 items decided 
+  by me, flagged ⚠ for optional human review (mostly Clarity/vagueness). No MOCK
+  run — real Jev model typesafe/jev-1.13-20260917.
+
+  Nothing failed. Say the word if you'd like the Stability or Margins views.
+
+✻ Baked for 6m 15s
+
+※ recap: QABAGE quality assessment of features/ is complete: qabage.json and qabage.xlsx are written, with 18 of 50 scenarios defect-free and 147 verdicts flagged for optional human review. Next action is yours; I can run stability or margins views if wanted. (disable recaps in /config)
+
+❯ /usage                                                                                                                                                                                                                                                            
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Settings  Status   Config   Usage   Stats
+
+  Session
+
+  Total cost:            $3.10 (costs may be inaccurate due to usage of unknown models)
+  Total duration (API):  5m 24s
+  Total duration (wall): 15m 36s
+  Total code changes:    149 lines added, 2 lines removed
+  Usage by model:
+  deepseek/deepseek-v4.1-flash:  53.8k input, 94.1k output, 955.4k cache read, 0 cache write ($3.10)
+
+  Esc to cancel   

@@ -1,0 +1,8 @@
+{
+  "name": "gherkin-quality-metrics-tools",
+  "private": true,
+  "description": "Pinned Node tools used by the gherkin-quality-metrics skill",
+  "dependencies": {
+    "gherkin-lint": "4.2.4"
+  }
+}

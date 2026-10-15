@@ -1,0 +1,73 @@
+rating_id,input_type,human_covered,human_total,human_hallucinated,human_relevance,human_clarity,human_completeness,human_singularity,human_notes
+R001,requirements,6,6,1,4,4,5,5,VCD nonexistence is recast as a system confirmation behaviour.
+R002,requirements,6,6,0,5,5,5,5,
+R003,rfps,5,5,0,5,5,5,5,
+R004,user_stories,5,5,0,5,4,4,5,Familiar-interface scenario has no action and the no-learning benefit is not exercised.
+R005,user_stories,5,5,0,5,4,4,5,Several outcomes restate goals rather than observable repository states.
+R006,requirements,6,6,0,5,5,5,5,
+R007,user_stories,5,5,0,5,5,5,5,
+R008,user_stories,5,5,0,5,4,4,5,Scenarios are on target but some outcomes are subjective or compressed.
+R009,requirements,6,6,0,5,5,5,4,The runtime scenario combines the operating-system and inter-process requirements.
+R010,user_stories,5,5,0,5,4,4,5,Certification benefits are only partly asserted.
+R011,rfps,5,5,0,5,4,5,5,Some Then steps restate the requirement without concrete result detail.
+R012,user_stories,5,5,0,5,5,4,5,Application and profile actions are covered but some stated benefits are omitted.
+R013,rfps,5,5,3,4,5,5,4,Invented side effects include notification waiting-list removal and offering to the next applicant.
+R014,requirements,5,6,0,5,4,4,5,The VCD statement is omitted and the alternatives in R3 are weakened.
+R015,rfps,5,5,0,5,5,5,5,
+R016,requirements,5,6,1,5,4,3,5,The VCD statement is omitted and either-or is incorrectly changed to a combined obligation.
+R017,user_stories,5,5,1,4,4,4,5,Pending-review status is invented and some source-specific benefits are not asserted.
+R018,requirements,6,6,0,5,5,5,5,
+R019,requirements,5,6,0,5,4,4,5,The VCD statement is omitted and several scenarios lack a When step.
+R020,rfps,5,5,1,4,3,5,3,Supervisor notification is invented and the timeline chains multiple When-Then pairs.
+R021,user_stories,5,5,2,3,5,5,5,Required-field validation and receipt confirmations add unstated behaviours.
+R022,rfps,5,5,1,4,5,5,4,Supervisor notification and status side effects extend the stated requirements.
+R023,requirements,6,6,0,5,4,5,5,Steps are precise although nested Feature blocks are not valid single-file Gherkin.
+R024,requirements,6,6,0,5,4,5,5,Content is clear although the nested Feature structure is invalid Gherkin.
+R025,requirements,6,6,4,2,5,5,5,Three rejection rules and a VCD-independence rule are not stated in the source.
+R026,user_stories,5,5,0,5,5,5,5,
+R027,rfps,5,5,1,4,5,5,5,Preserving the existing application is an additional asserted side effect.
+R028,user_stories,2,5,0,5,3,2,5,Maintenance through the web Pure and workflow tools is mostly not exercised.
+R029,requirements,5,6,0,5,4,4,5,Thermostat steps do not exclude data beyond temperatures and settings.
+R030,user_stories,5,5,1,4,4,4,5,Submission confirmations are added and several certification benefits are omitted.
+R031,user_stories,5,5,0,5,4,5,5,Two Background blocks reduce structural clarity but all stories are exercised.
+R032,rfps,5,5,0,5,5,5,5,
+R033,rfps,5,5,0,5,5,5,5,
+R034,requirements,6,6,0,5,5,5,5,
+R035,user_stories,5,5,0,5,3,3,4,Several outcomes are vague and selection plus deselection are bundled.
+R036,rfps,5,5,0,5,5,5,5,
+R037,rfps,5,5,0,5,5,5,5,
+R038,requirements,6,6,0,5,4,5,5,The two only statements for thermostat values and settings are slightly ambiguous.
+R039,rfps,5,5,6,2,4,5,2,Multiple status notification and availability side effects are unsupported by the source.
+R040,rfps,5,5,0,5,5,5,5,
+R041,rfps,5,5,2,4,3,5,3,Acceptance and refusal are chained and generic status updates plus an error are invented.
+R042,rfps,5,5,0,5,5,5,5,
+R043,requirements,6,6,0,5,5,5,5,
+R044,rfps,5,5,0,5,4,5,5,The first scenario asserts included details without making declaration explicit in the action.
+R045,requirements,6,6,0,5,5,5,5,
+R046,rfps,4,5,1,4,3,4,5,Nearest assignment is not asserted and a dispatched status is added instead.
+R047,rfps,4,5,0,5,3,4,5,CV upload has no observable outcome and the global Background is incoherent across roles.
+R048,requirements,6,6,1,4,3,5,2,Navigation bundles four behaviours and uses a Then-When-Then sequence.
+R049,rfps,5,5,0,5,4,4,5,The notification scenario triggers notification rather than receipt of an application.
+R050,user_stories,0,5,0,5,5,1,5,Scenarios only show fields or forms and do not exercise describing applying or saving details.
+R051,user_stories,4,5,0,5,3,4,5,Deselection is absent and a second Background makes the feature structurally invalid.
+R052,user_stories,2,5,1,4,4,2,5,External-channel maintenance and existing-version acceptance are absent; confirmations are invented.
+R053,rfps,5,5,0,5,5,5,5,
+R054,requirements,6,6,0,5,4,5,5,The scenario content is clear but stray nested code fences make the generated block malformed.
+R055,user_stories,5,5,0,5,5,5,5,
+R056,requirements,5,6,2,4,5,4,5,VCD is omitted while automated validation and alternative evidence acceptance are invented.
+R057,user_stories,5,5,0,5,4,5,3,Subscription scenarios chain selection with later notification behaviour.
+R058,rfps,5,5,0,5,5,5,5,
+R059,rfps,5,5,3,3,4,5,3,Error display priority escalation and call-taker notification are unstated additions.
+R060,user_stories,2,5,4,3,5,2,3,Metadata confirmation redirection and pre-population behaviours are invented while key channels are incomplete.
+R061,requirements,6,6,1,4,5,5,5,Preventing duplicate creation is added beyond the required error message.
+R062,user_stories,4,5,1,4,5,4,5,Publication attribution is absent and link persistence is an unstated constraint.
+R063,rfps,5,5,0,5,5,5,5,
+R064,requirements,6,6,0,5,5,5,5,
+R065,rfps,5,5,0,5,5,5,5,
+R066,user_stories,5,5,0,5,5,4,5,Core actions are covered but some certification and trainer-selection benefits are omitted.
+R067,requirements,6,6,1,4,4,5,5,Windows-specific communication mechanisms are stronger than the stated platform constraint.
+R068,user_stories,5,5,1,4,5,4,5,Review status is invented and some source-specific certification benefits are not asserted.
+R069,user_stories,3,5,4,3,4,3,4,Design standards integration validation and tool constraints replace parts of the stated behaviours.
+R070,requirements,5,6,1,4,5,3,5,VCD is omitted and the documentation-or-criteria choice is incorrectly made cumulative.
+R071,user_stories,5,5,0,5,5,5,5,
+R072,requirements,6,6,0,5,4,4,5,The UIS-specific display obligation is only implicit and the first scenario lacks a When step.

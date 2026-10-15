@@ -1,0 +1,169 @@
+{
+ "data_xlsx": "../qabage-skill-v1-deepseek/analysis/Data.xlsx",
+ "runs": [
+  {
+   "file": "DeepSeek-llm_eval_run_1/qabage-DeepSeek-llm_eval_run_1.json",
+   "setup": "DS-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "DeepSeek v4.1 Flash (high)",
+   "run": 1,
+   "sha256": "8387f1968a837c2194ddb423df2f4ee94e2adb605db9656c7e84fcd485e3582e"
+  },
+  {
+   "file": "DeepSeek-llm_eval_run_2/qabage-DeepSeek-llm_eval_run_2.json",
+   "setup": "DS-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "DeepSeek v4.1 Flash (high)",
+   "run": 2,
+   "sha256": "711522e4c6a14696b66b53f8c35c158c4203dfaf547a059c1ff5a53f31a2daeb"
+  },
+  {
+   "file": "DeepSeek-llm_eval_run_3/qabage-DeepSeek-llm_eval_run_3.json",
+   "setup": "DS-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "DeepSeek v4.1 Flash (high)",
+   "run": 3,
+   "sha256": "0992b7df542c69a4c81233268aed70901075328ad38d25b8ae0c9c78ee1b646c"
+  },
+  {
+   "file": "Sol-llm_eval_run_1/qabage-Sol-llm_eval_run_1.json",
+   "setup": "GPT-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "GPT-6.1-Sol (high)",
+   "run": 1,
+   "sha256": "4157e712fe2e15dfa0de19048de4a870d1d3925aea6d950aa50489d181698925"
+  },
+  {
+   "file": "Sol-llm_eval_run_2/qabage-Sol-llm_eval_run_2.json",
+   "setup": "GPT-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "GPT-6.1-Sol (high)",
+   "run": 2,
+   "sha256": "577015e5f3a6f49d3b8792e5277f3414b150d8d097a55891485da432ccc64ff4"
+  },
+  {
+   "file": "Sol-llm_eval_run_3/qabage-Sol-llm_eval_run_3.json",
+   "setup": "GPT-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "GPT-6.1-Sol (high)",
+   "run": 3,
+   "sha256": "800c49b58de039c7776b69ab75fa88f023b37f8b78557a5378e9d65575e35b81"
+  },
+  {
+   "file": "deepseek-4.1-flash-jev_eval_run_1/qabage_run_1.json",
+   "setup": "DS+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "DeepSeek v4.1 Flash",
+   "run": 1,
+   "sha256": "582c1a865a91dccc88d239baa0aeea4dddabb136d3e318726cd7bb5a30b3ead7"
+  },
+  {
+   "file": "deepseek-4.1-flash-jev_eval_run_2/qabage_run_2.json",
+   "setup": "DS+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "DeepSeek v4.1 Flash",
+   "run": 2,
+   "sha256": "b976a4d214457c5165de6cb4c50fcefdf7d0eac59508865ff527995be8359e93"
+  },
+  {
+   "file": "deepseek-4.1-flash-jev_eval_run_3/qabage_run_3.json",
+   "setup": "DS+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "DeepSeek v4.1 Flash",
+   "run": 3,
+   "sha256": "6a5aa2d17078dad8a8774851634eebb7afd2ad4b75e2b3c7ad400066a660d0ef"
+  },
+  {
+   "file": "Sol-Jev_eval_run_1/qabage_Sol-Jev_run_1.json",
+   "setup": "GPT+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "GPT-6.1-Sol (high)",
+   "run": 1,
+   "sha256": "262bcdcc95edc9bfedd09a5f9d0c57203625d6c637264e00deb251ad92baa821"
+  },
+  {
+   "file": "Sol-Jev_eval_run_2/qabage_Sol-Jev_run_2.json",
+   "setup": "GPT+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "GPT-6.1-Sol (high)",
+   "run": 2,
+   "sha256": "7499a847537ed41190bbfa926b70a29d76611b52a67503610ad6be90dfa61d26"
+  },
+  {
+   "file": "Sol-Jev_eval_run_3/qabage_Sol-Jev_run_3.json",
+   "setup": "GPT+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "GPT-6.1-Sol (high)",
+   "run": 3,
+   "sha256": "04963efe7bff3c004ae7e10b05ee062d051d2e2bf1967ad7c56953e8a5c5ae52"
+  },
+  {
+   "file": "QWen_3.8_Next_High-LLM_only-eval_run_1/qabage.json",
+   "setup": "QWen-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "run": 1,
+   "sha256": "3952206bdba2eea582c2d39a8d30ba69877531646e252d683cca5ae4a28e0fca",
+   "chat_export": "QWen_3.8_Next_High-LLM_only-eval_run_1/2026-10-13-140128-command-messageqabage-gherkin-llmcommand-mess.txt",
+   "chat_export_sha256": "e4e09618e66092b75e6c4ef5791eeb58bf6424a01a3964d82bcde87f830f7ed5"
+  },
+  {
+   "file": "QWen_3.8_Next_High-LLM_only-eval_run_2/qabage.json",
+   "setup": "QWen-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "run": 2,
+   "sha256": "372e012613b4e7d163148186c8a134534b7ff204fe450d61f9a74dd56fef4b8f",
+   "chat_export": "QWen_3.8_Next_High-LLM_only-eval_run_2/2026-10-13-135503-command-messageqabage-gherkin-llmcommand-mess.txt",
+   "chat_export_sha256": "fb3e04cda2bcb5adc12733debb9d5f02efb91a76136a7502e2439a14b379e504"
+  },
+  {
+   "file": "QWen_3.8_Next_High-LLM_only-eval_run_3/qabage.json",
+   "setup": "QWen-LLM",
+   "skill": "qabage-gherkin-llm",
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "run": 3,
+   "sha256": "96bb921607fc7d9feaffe25473ed87b0792d9c178b9160dff7259db2c22af756",
+   "chat_export": "QWen_3.8_Next_High-LLM_only-eval_run_3/2026-10-13-135017-command-messageqabage-gherkin-llmcommand-mess.txt",
+   "chat_export_sha256": "c4109892c5a7069d3f2933e835cdf6d73ba623bdaa2933aac0623eb1d06188d5"
+  },
+  {
+   "file": "QWen_3.8_Next_High-Jev-eval_run_1/qabage.json",
+   "setup": "QWen+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "run": 1,
+   "sha256": "4187cb8bb75a9b78aee504871518cf27b56a9d04827e3e1a75a51bc594827e4c",
+   "chat_export": "QWen_3.8_Next_High-Jev-eval_run_1/2026-10-13-122850-command-messageqabage-gherkin-jevcommand-mess.txt",
+   "chat_export_sha256": "f9b6ce7eaad0b8a4a12434241f37acae090f653b7ca0682b2600a30efa9c800f"
+  },
+  {
+   "file": "QWen_3.8_Next_High-Jev-eval_run_2/qabage.json",
+   "setup": "QWen+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "run": 2,
+   "sha256": "6ae9bc06ebd4d000965c76c223f8fe27b79ed4f50632b3efd6314c76907f3fbd",
+   "chat_export": "QWen_3.8_Next_High-Jev-eval_run_2/2026-10-13-123036-command-messageqabage-gherkin-jevcommand-mess.txt",
+   "chat_export_sha256": "637905b07bb41fdb51083f6d3fee4955d764561bdcbe59a724363ad7391a07c3"
+  },
+  {
+   "file": "QWen_3.8_Next_High-Jev-eval_run_3/qabage.json",
+   "setup": "QWen+Jev",
+   "skill": "qabage-gherkin-jev",
+   "model": "qwen3.8-flash-next (local; high, directory label 125B)",
+   "run": 3,
+   "sha256": "6aa7eca2d2841c667f2f81c7ab1b58508e793ba05ad4ac62c690e5b8a667e05a",
+   "chat_export": "QWen_3.8_Next_High-Jev-eval_run_3/2026-10-13-122946-command-messageqabage-gherkin-jevcommand-mess.txt",
+   "chat_export_sha256": "bfc36b8fd83034f1ca13cc0a77c2b2cf385b382f066bec1a6e238eceed65ceeb"
+  }
+ ],
+ "data_xlsx_sha256": "ab97a97ab04131c0f4e14587a100ae97d42a92d6fd1a23f011660ec023d8f41a",
+ "qwen_execution": {
+  "hardware": "NVIDIA DGX Spark",
+  "parallel_runs_per_setup": 3,
+  "local_inference_charge_eur": 0,
+  "duration_source": "QWen chat export /usage Total duration (API and wall)",
+  "displayed_usd_costs": "Token-price estimates from the agent harness; not charges for local inference"
+ }
+}
