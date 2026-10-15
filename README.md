@@ -1,5 +1,7 @@
 # QA-BAdGE
 
+![QA-BadGE Banner](./wiki/QA-BAdGE_%20Luminous%20Gherkin%20Quality%20Lens.png)
+
 **Turn your Gherkin feature files into a structured, traceable quality review.**
 
 QA-BAdGE is an **agent skill for assessing the quality of BDD scenarios in your own project**. Give it your `.feature` files, define which files belong to the same suite, and receive a report of ambiguous wording, unnecessary actions, mixed purposes, duplicate scenarios, missing context and inconsistent business terminology. Findings are organized by quality attribute and linked to the scenarios, steps or pairs behind them, so you can inspect what needs attention and decide what to revise.
