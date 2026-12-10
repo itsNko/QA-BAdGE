@@ -4,7 +4,7 @@
 
 **Replace before publication:** [AUTHORS]. [YEAR]. *[PAPER TITLE]*. [JOURNAL, VOLUME, PAGES]. [DOI OR URL]. Replication package: [QA-BAdGE](https://github.com/itsNko/QA-BAdGE), [ARCHIVED RELEASE DOI / VERSION / COMMIT].
 
-**License template:** [LICENSE FOR ORIGINAL SOFTWARE AND DOCUMENTATION; ADD THE CORRESPONDING LICENSE FILE]. Dataset terms must be attributed separately. No release DOI or license for this repository is asserted by these templates.
+**License template:** [Link](https://github.com/itsNko/QA-BAdGE?tab=GPL-3.0-1-ov-file)
 
 The repository is named **QA-BAdGE**; executable paths use **`qabage-gherkin-jev`** and **`qabage-gherkin-llm`**. This preserves the existing artifact names without inventing an expansion of the repository name.
 
