@@ -93,10 +93,6 @@ The Deininger ZIP contains the **nine selected files plus 72 candidate files** i
 
 The [Wiki](wiki/Home.md) covers the method, architecture, state of the art and evaluation in detail. [Publishing instructions](wiki/Publishing-the-Wiki.md) explain how to upload its pages to the separate [GitHub Wiki](https://github.com/itsNko/QA-BAdGE/wiki).
 
-## Publication and license
-
-**Publication template — replace before release:** [AUTHORS]. [YEAR]. *[PAPER TITLE]*. [JOURNAL / VOLUME / PAGES]. [DOI OR URL].
-
-**License template — replace before release:** [LICENSE FOR ORIGINAL CODE AND DOCUMENTATION; ADD A LICENSE FILE]. Third-party datasets retain their own terms. This template does not grant a license.
+## [License](https://github.com/itsNko/QA-BAdGE?tab=GPL-3.0-1-ov-file)
 
 The conceptual sources and dataset citations are listed in [References](wiki/References.md).
