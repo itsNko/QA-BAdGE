@@ -85,8 +85,7 @@ Read the [evaluation design](wiki/Evaluation-Design.md), [Wautelet results](wiki
 │   ├── entrypoint.sh          Authentication seeding and network setup
 │   ├── codex/                 Historical container configuration
 │   └── codex_usage.py         Session-usage extraction helper
-├── wiki/                      Detailed documentation and Wiki upload guide
-└── to_delete/                 Working literature notes used for documentation
+└── wiki/                      Detailed documentation and Wiki upload guide
 ```
 
 The Deininger ZIP contains the **nine selected files plus 72 candidate files** in a nested directory. Use the sample manifest, not a recursive scan of the entire extracted archive. Packaged skills also predate a source-level evaluator-metadata fix; see [Repository and artifacts](wiki/Repository-and-Artifacts.md).
